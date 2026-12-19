@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>Deutsch B1 Pro – Deine Lernplattform</title>
+<meta name="claude:search" content="German B1 course planner (ÖSD/Goethe) for 10 weeks, 8 June to 11 August 2026: every Woche and Lektion with its exact activities, checkboxes for progress, and a built-in lesson for each grammar topic (explanations in Moroccan Darija, German examples with Arabic translation, self-check exercises).">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#172554">
+<meta name="description" content="Deutsch B1 Pro – منصة تفاعلية للتحضير لامتحان الألمانية B1.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#f2f4f8;--card:#fff;--ink:#16203a;--mut:#5b6580;--line:#dbe0ec;--acc:#1c3f94;--on:#fff;--hi:#f2b705;--ok:#16794f;--bad:#b8322a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1322;--card:#172038;--ink:#e8ecf8;--mut:#9aa6c9;--line:#29345a;--acc:#9bb2ff;--on:#0e1322;--ok:#4cc38a;--bad:#ff8a80;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0e1322;--card:#172038;--ink:#e8ecf8;--mut:#9aa6c9;--line:#29345a;--acc:#9bb2ff;--on:#0e1322;--ok:#4cc38a;--bad:#ff8a80;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:780px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:1.6rem;margin:0;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:2px 0 12px}
+.bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);width:0;transition:width .3s}
+.pct{color:var(--mut);font-size:.88rem;margin:5px 0 12px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+nav button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:8px;font:inherit;font-size:.9rem;cursor:pointer}
+nav button[aria-current=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 16px 14px;margin-bottom:12px}
+.lh{margin:12px 0 4px;font-weight:700}.lh small{color:var(--mut);font-weight:400}
+.it{display:flex;gap:8px;align-items:flex-start;padding:5px 0;flex-wrap:wrap}
+.it input[type=checkbox]{margin-top:5px;width:18px;height:18px;flex:none}
+.it.done label{text-decoration:line-through;color:var(--mut)}
+.tag{flex:none;font-size:.72rem;font-weight:700;border-radius:4px;padding:1px 6px;margin-top:3px;color:#fff;min-width:68px;text-align:center}
+.G{background:#1c3f94}.V{background:#7a3db8}.S{background:#b5530a}.L{background:#0f7a7a}.H{background:#5b6b0a}.W{background:#a3265a}.T{background:#c8372d}
+.it label{flex:1;min-width:180px}
+.dl{border:1px solid var(--acc);color:var(--acc);background:none;border-radius:6px;padding:1px 9px;font:inherit;font-size:.8rem;cursor:pointer}
+.dl[aria-pressed=true]{background:var(--acc);color:var(--on)}
+.off{color:var(--mut);font-style:italic;padding:6px 0}
+.les{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:4px 14px 12px;margin:6px 0}
+.les h3{margin:10px 0 4px;font-size:1.05rem}.les h4{margin:14px 0 4px;font-size:.95rem}
+.rule{border-inline-start:4px solid var(--hi);padding:2px 0;padding-inline-start:12px;margin:8px 0}
+.ex{direction:ltr;display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}
+.ex .ar{direction:rtl;text-align:right;color:var(--mut)}
+@media (max-width:520px){.ex{flex-direction:column;gap:2px}.ex .ar{text-align:left}}
+.q{padding:8px 0;border-top:1px solid var(--line)}.q p{margin:0 0 6px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.row input{flex:1;min-width:130px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit}
+.row button{padding:7px 14px;border:0;border-radius:6px;background:var(--acc);color:var(--on);font:inherit;cursor:pointer}
+.fb{margin-top:5px;font-size:.93rem}.fb.ok{color:var(--ok)}.fb.no{color:var(--bad)}
+.lst button{display:block;width:100%;text-align:start;margin:6px 0;padding:10px 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;font:inherit;cursor:pointer}
+.q p,.row input,.vt .de,.les p.de{direction:ltr;text-align:left}.vt{width:100%;border-collapse:collapse}.vt td{padding:6px 8px;border-bottom:1px solid var(--line)}.vt .ar{direction:rtl;text-align:right;color:var(--mut);cursor:pointer}.vt.hide .ar{visibility:hidden}.vt.hide .ar.sh{visibility:visible}
+.wh{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px;font-size:1.1rem}.wh .wd{margin-inline-start:auto;color:var(--mut);font-size:.78rem}.card .ar{direction:rtl;text-align:right}.fe{color:var(--mut);font-size:.85rem}.ex2{margin:6px 0 2px}.nt{color:var(--mut);font-size:.9rem;margin:2px 0}.wl.hide .ar{visibility:hidden;cursor:pointer}.wl.hide .ar.sh{visibility:visible}textarea,select{width:100%;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}.row select{flex:1;min-width:110px;width:auto}
+:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
+
+#probar{margin:14px 0;padding:14px 16px}
+#probar .row{margin-top:7px}
+#probar input{min-width:0}
+#probar button,#installapp,#exportdata{border:0;border-radius:8px;background:var(--acc);color:var(--on);padding:8px 12px;font:inherit;cursor:pointer}
+#probar button:disabled{opacity:.55;cursor:not-allowed}
+#cloudstatus{float:inline-end;color:var(--ok)}
+@media(max-width:520px){#probar .row input{width:100%;flex-basis:100%}#probar button{flex:1}}
+body{padding-bottom:env(safe-area-inset-bottom,0px)}
+
+.hero{padding:22px 22px 18px;display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap;border-radius:18px;background:linear-gradient(135deg,#12234d,#234b91);color:#fff;border:0;box-shadow:0 12px 30px #10234b22}
+.hero h1{font-size:2rem;letter-spacing:-.04em}.hero h1 span{color:#f6c85f}.hero .sub{color:#d8e3ff;margin-top:6px}.eyebrow{font-size:.68rem;letter-spacing:.16em;color:#b8c9ef;font-weight:800;margin-bottom:5px}.local-pill{font-size:.78rem;background:#ffffff18;border:1px solid #ffffff30;border-radius:30px;padding:7px 11px;color:#e9f1ff}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.toolbar button,.toolbar .dl{border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);padding:8px 12px;font:inherit;font-size:.86rem;cursor:pointer}.toolbar button:first-child{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 20px}.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}.stat strong{display:block;font-size:1.35rem;line-height:1.3;color:var(--acc)}.stat span{font-size:.78rem;color:var(--mut)}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:12px 0 7px;font-weight:750}.section-heading small{font-size:.75rem;color:var(--mut);font-weight:400}
+main{max-width:980px;padding:26px 20px 70px}.card{border-radius:14px;padding:10px 18px 16px;margin-bottom:14px;box-shadow:0 3px 14px #16203a08}nav{position:sticky;top:0;z-index:5;padding:8px 0;background:var(--bg);margin-bottom:14px}nav button{border-radius:999px;padding:7px 13px}.bar{height:12px;border-radius:99px}.bar i{border-radius:99px}.pct{margin:7px 0 16px}.it{padding:8px 2px}.les{border-radius:12px;padding:8px 16px 14px}.lst button{border-radius:11px}.tag{border-radius:6px}
+@media(max-width:600px){main{padding:16px 13px 55px}.hero h1{font-size:1.65rem}.stats{gap:7px}.stat{padding:10px}.stat strong{font-size:1.15rem}.section-heading{align-items:flex-start;flex-direction:column;gap:0}.toolbar button,.toolbar .dl{flex:1;text-align:center}}
+
+
+nav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav button{flex:none;white-space:nowrap;min-height:40px}
+button,.dl,input,select{min-height:38px}
+.xg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:8px}
+.xb{border:0;border-radius:10px;background:var(--acc);color:var(--on);padding:10px 14px;font:inherit;cursor:pointer;margin:4px 4px 4px 0}.xb span{display:block;font-size:1.4rem}
+.xb.ok{background:var(--ok);color:#fff}.xb.no{background:var(--bad);color:#fff}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.g4 .xb{margin:0;padding:10px 4px}
+.fc{text-align:center;padding:26px 10px;font-size:1.5rem}.fc hr{border:0;border-top:1px solid var(--line);margin:16px 0}.fc .de{font-weight:700}
+.nb{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--card);border:1px solid var(--hi);border-radius:12px;padding:8px 14px;margin-bottom:12px}
+.bars{display:flex;gap:8px;align-items:flex-end;height:110px;margin:10px 0}.bars div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:2px}.bars i{display:block;width:100%;background:var(--acc);border-radius:5px 5px 0 0}.bars small{color:var(--mut);font-size:.7rem}
+.set{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:8px 0}.set label{display:flex;flex-direction:column;gap:3px;font-size:.88rem;color:var(--mut)}.set input,.set select{padding:7px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.hbox{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.tg{border:1px solid #ffffff40;background:#ffffff18;color:#fff;border-radius:50%;width:38px;height:38px;padding:0;cursor:pointer;font-size:1.1rem}
+#live{grid-template-columns:repeat(4,1fr)}@media(max-width:600px){#live{grid-template-columns:repeat(2,1fr)}}
+.fs{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;padding:calc(12px + env(safe-area-inset-top,0px)) 14px calc(12px + env(safe-area-inset-bottom,0px));overflow:hidden}
+.ci{width:42px;height:42px;min-height:0;border-radius:50%;border:0;background:#ffffff38;color:inherit;font-size:1.1rem;cursor:pointer;padding:0;flex:none}
+.ft{display:flex;justify-content:space-between}.ft .ci{background:var(--line);color:var(--ink)}
+.fn{font-weight:800;color:var(--mut);margin:8px 2px 0}.fsub{text-align:center;color:var(--mut);font-size:.85rem}
+.fpb{height:5px;background:var(--line);border-radius:3px;margin:6px 0 12px}.fpb i{display:block;height:100%;background:#4488dd;border-radius:3px;transition:width .2s}
+.fcard{flex:1;border-radius:28px;background:#4488dd;color:#fff;padding:16px;display:flex;flex-direction:column;position:relative;cursor:pointer;min-height:0}.fcard.back{background:#43968a}
+.fa{display:flex;align-items:center;gap:10px}.fa span{flex:1;font-size:.95rem}
+.fb2{display:flex;gap:8px;align-items:center;margin-top:14px}.fb2 .pill{margin-inline-end:auto;font-size:.72rem;font-weight:800;letter-spacing:.08em;background:#ffffff30;border-radius:20px;padding:6px 12px}
+.fm{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.9rem;font-weight:800;padding:10px;overflow:auto}.fm small{font-size:1rem;font-weight:400;opacity:.9}
+.fm input{width:100%;font-size:1rem;color:var(--ink);background:var(--card);border:0;border-radius:10px;padding:10px}
+.fg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}.fg button{border:0;border-radius:18px;color:#fff;padding:12px 4px;font:inherit;font-weight:800;cursor:pointer}.fg small{display:block;font-weight:400;opacity:.9}
+.sw{position:relative;width:56px;height:32px;flex:none}.sw input{opacity:0;position:absolute;inset:0;width:100%;height:100%;margin:0;z-index:1;cursor:pointer}.sw i{position:absolute;inset:0;background:#00000040;border-radius:20px}.sw i::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:transform .15s}.sw input:checked+i{background:#16794f}.sw input:checked+i::after{transform:translateX(24px)}
+.fmn{position:absolute;inset-inline:16px;top:116px;z-index:3;background:var(--card);color:var(--ink);border-radius:14px;padding:10px;box-shadow:0 8px 30px #0004;display:flex;flex-direction:column;gap:8px;cursor:default}.fmn button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:10px;font:inherit;cursor:pointer}.fmn label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.9rem}.fmn select{width:auto;min-width:110px}
+.fs{direction:ltr}.fm{flex-direction:column;gap:16px}.fw{font-size:2rem;font-weight:800;line-height:1.35}.fx{font-size:1.2rem;font-weight:500;opacity:.95;line-height:1.5}.x2{font-size:1.1rem;opacity:.85}.fsub,.fmn{direction:rtl}.fn{direction:ltr}.fa span{text-align:start}
+</style></head><body><main>
+<section class="hero card"><div><div class="eyebrow">PERSONAL LEARNING SPACE</div><h1>Deutsch B1 <span>Pro</span></h1><p class="sub">مسارك الشخصي نحو شهادة B1 · ÖSD / Goethe</p></div><div class="hbox"><div class="local-pill">● خاص بك · الحفظ المحلي مفعّل</div><button id="themeToggle" type="button" class="tg" aria-label="المظهر">☾</button><button id="installapp" type="button" class="tg" hidden>＋</button></div></section>
+<div hidden><button id="exportdata" type="button">export</button><input id="importdata" type="file" accept="application/json" hidden></div>
+<section class="stats" id="live"></section>
+<div class="section-heading"><span>تقدمك الدراسي</span><small>كيتم الحفظ تلقائياً على هاد الجهاز</small></div>
+<div class="bar"><i id="pb"></i></div><div class="pct" id="pp"></div>
+<nav id="nav"></nav>
+<div id="app"></div>
+</main>
+<script>
+const D=[
+[1,[
+["L1","8.6","T|Vokabeltest;;W|10 Sätze aus Vokabelliste B1;;S|Sprichwörter;;S|Etwas erklären, (nicht) zustimmen, über Erfahrung sprechen;;G|Wer X macht, macht X · brauchen…zu · Es ist besser X zu machen als Y · gleich teuer/schön"],
+["L2","9.6","V|Wiederholung Vokabel 8.6;;S|Führerschein;;V|Autos + Sätze schreiben;;W|Unfall;;S|Unfall"],
+["L3","10.6","V|Autos;;T|Schnelltest Partizip;;G|Passiv Präsens;;S|Passiv sprechen/schreiben;;L|Verkehr (DaF Kompakt Lektion 18)"],
+["L4","11.6","V|Wiederholung B1, fordern vs fördern;;V|Staat/Politik, Parteien;;T|Schnelltest Partizip 2 + Verben mit/ohne Akkusativobjekt;;G|Passiv Präsens;;S|Passiv sprechen"],
+["L5","12.6","T|Vokabel Quiz + Parteien;;L|Lesen + Sätze (beitragen, anbieten, dazu, der Unterhalt, schonen);;G|Struktur Partizip;;S|Opferfest"]]],
+[2,[
+["L1","15.6","G|Korrektur Hausaufgaben Passiv;;W|Kriegsplan & Diagnose;;S|Grüner Marsch + Passiv Vergangenheit;;V|Krieg/Gewalt"],
+["L2","16.6","G|Partizip Übung;;G|Mehrteilige Konnektoren, je…desto, egal ob…oder;;S|Aussprache (Arbeitsblatt)"],
+["L3","17.6","OFF|Fatih Mouharram"],
+["L4","18.6","L|Konsumverhalten;;S|Konsumverhalten"],
+["L5","19.6","S|Wohin willst du mit mir fahren?;;S|Was ist dein Urlaubstyp?;;T|Vokabeltest;;H|Netzwerk neu B1 Kapitel 1"]]],
+[3,[
+["L1","22.6","V|Wiederholung Vokabel;;H|Reisebüro;;S|Reisebüro + Nachspielen;;G|besser vs lieber vs bevorzugen;;G|da vs obwohl;;S|da / obwohl;;W|Bildergeschichte + Vokabel;;H|ICE + Vokabel Zug/Bahnhof"],
+["L2","23.6","V|Vokabel Zug;;H|ICE;;L|Auf der Alm;;T|Vokabel Check;;G|Rückblick Nebensätze: Temporale Nebensätze"],
+["L3","24.6","L|Text zusammenfassen (Worum geht es?);;L|Was ist passiert? Warum hat er…?;;G|Temporale Nebensätze + Plusquamperfekt;;S|Temporale Nebensätze"],
+["L4","25.6","V|Wiederholung;;S|Geräte und Erfindungen;;H|Geräte und Erfindungen;;G|lassen"],
+["L5","26.6","H|Netzwerk neu B1 Kapitel 2;;L|Lesen + Hören + Sprechen (Kursbuch);;G|Bedeutungen von erst, mithilfe, indem"]]],
+[4,[
+["L1","29.6","S|Beziehungen;;L|Beziehungen"],
+["L2","30.6","S|Beziehungen;;L|Beziehungen"],
+["L3","1.7","T|Vokabeltest;;G|Relativsätze mit deren/dessen (Wimmelbilder);;G|Relativsätze: Ich mag Leute, die…;;S|Präsentation: Online Leute treffen oder spontan?"],
+["L4","2.7","S|Präsentation: Einleitung + Heimatland"],
+["L5","3.7","S|Präsentation: Persönliche Erfahrung + Vor-/Nachteile/Meinung"]]],
+[5,[
+["L1","6.7","T|Schnelltest Präteritum;;V|Kursbuch Veränderungen;;H|Veränderungen;;S|Veränderungen"],
+["L2","7.7","T|Schnelltest Präteritum Teil 2;;V|Kursbuch Veränderungen;;S|Anliegen, Ziele: vorhaben, sich sehnen nach, sich einsetzen für"],
+["L3","8.7","T|Schnelltest Vokabel;;T|Schnelltest Präteritum;;H|Prüfungsvorbereitung: Hören (alle Teile + Vokabel), Prüfung 1"],
+["L4","9.7","T|Vokabel Check Kursbuch Woche 5;;W|Erklärungen Schreiben;;W|Simulation Schreiben"],
+["L5","10.7","T|Test + Vokabel;;S|Training Sprechen;;W|Training Schreiben;;S|Redemittel Gemeinsam + Meinung"]]],
+[6,[
+["L1","13.7","T|Bootcamp A2.2 Grammatik;;L|Lesen Teil 1 und 2"],
+["L2","14.7","T|Vokabeln Check;;L|Lesen Teil 3, 4 und 5;;G|Übersicht Konjunktiv 1"],
+["L3","15.7","G|Grammatik;;T|Vokabeltest;;L|Lesen-Test Prüfung 14"],
+["L4","16.7","G|Verben mit Präpositionen, lassen, Nebensätze;;L|Korrektur Prüfung 14;;S|Präsentation Prüfung 14 (Zoos ja oder nein)"],
+["L5","17.7","S|3 Themen + Skizze vorbereiten;;W|Hausaufgaben Woche 6"]]],
+[7,[
+["L1","20.7","G|Grammatik Hausaufgaben;;H|Prüfung 15;;S|Gemeinsam etwas planen: Fahrradausflug"],
+["L2","21.7","OFF|Abwesend (Visumsverfahren)"],
+["L3","22.7","L|Bedeutungen erschließen (Teil 2);;T|Vokabeltest (Dialoge);;W|Schreiben Teil 2 + Redemittel"],
+["L4","23.7","OFF|Abwesend (Visumsverfahren)"],
+["L5","24.7","L|Lesen 24. Juli;;G|Perfekt mit zu, Relativsätze mit was;;S|Gemeinsam planen: Prüfung 13 Bürgermeisterempfang"]]],
+[8,[
+["L1","27.7","G|Passiv Ersatzform (sich + lassen + Verb);;G|Übersicht Partizip 2 + zu haben/sein + Relativsätze mit was;;W|Schreiben Upgrade (Nomen → Relativsatz/Adj, Konjunktiv 2);;S|Sprechen"],
+["L2","28.7","T|Vokabeltest (5);;G|Perfekt mit zu haben/sein;;W|Dein Lügner-Freund;;H|Prüfung 13"],
+["L3","29.7","V|Vokabel;;G|Relativsätze mit was;;S|Protest zeigen, indem man demonstriert"],
+["L4","30.7","OFF|Feiertag (Thronfest)"],
+["L5","31.7","OFF|Abwesend (Visumsverfahren)"]]],
+[9,[
+["L1","3.8","G|Hausaufgaben Grammatik Woche 8;;T|Bootcamp B1.2;;W|Grammatik im Schreiben einsetzen (Prüfung 9 Teil 1 und 3)"],
+["L2","4.8","G|Verben und Adjektive mit Präpositionen;;S|Prüfungssimulation"],
+["L3","5.8","T|Bootcamp B1.2;;G|Wiederholung Präteritum + Geschichte (Einkaufen rund um die Uhr);;T|Quiz Verben mit Präpositionen;;S|Prüfungssimulation"],
+["L4","6.8","S|Dialog 1: Vokab + Redemittel Gemeinsam etwas planen;;S|Prüfungssimulation"],
+["L5","7.8","L|Gesetze und Verbrechen;;S|Dafür / Dagegen;;L|Prüfung 10 und 11"]]],
+[10,[
+["L1","10.8","L|Lesen Teil 3 und 4 Übungen"],
+["L2","11.8","T|K2PQP;;H|Modelltest 1 Hören (ÖSD B1)"]]]
+];
+
+const L=[
+["Partizip 2","التصريف الثالث (Partizip 2) هو صيغة الماضي للفعل، ويُستعمل مع haben/sein (Perfekt) ومع werden (Passiv).<div class='rule'>منتظم: ge-…-t (machen → gemacht)<br>شاذ: ge-…-en (gehen → gegangen)<br>المنتهي بـ -ieren: بلا ge- (reparieren → repariert)<br>المنفصل: ge في الوسط (aufstehen → aufgestanden)</div>",
+[["Ich habe das Auto repariert.","أصلحتُ السيارة."],["Er ist nach Hause gegangen.","ذهب إلى البيت."],["Sie ist früh aufgestanden.","استيقظت باكرًا."]],
+[["Partizip 2 von <i>machen</i>:","gemacht","فعل منتظم: ge + الجذر + t."],["Partizip 2 von <i>reparieren</i>:","repariert","المنتهي بـ -ieren لا يأخذ ge-."],["Partizip 2 von <i>aufstehen</i>:","aufgestanden","فعل منفصل: ge بين auf و stehen، والفعل شاذ (-en)."]]],
+["Passiv","نستعمل المبني للمجهول (Passiv) حين لا يهمّ الفاعل ويهمّ الحدث.<div class='rule'>المضارع: werden (مُصرَّف) + Partizip 2 في آخر الجملة.<br>الماضي: wurde / wurden + Partizip 2.</div>يتصرف werden حسب الفاعل: المفرد wird، الجمع werden.",
+[["Das Auto wird repariert.","السيارة يتم إصلاحها."],["Die Regeln werden erklärt.","تُشرح القواعد."],["Der Grüne Marsch wurde 1975 organisiert.","نُظّمت المسيرة الخضراء سنة 1975."]],
+[["Die Hausaufgaben ___ morgen korrigiert. (wird/werden)","werden","Hausaufgaben جمع ← werden."],["Der Text ___ gelesen. (wird/werden)","wird","Text مفرد ← wird."],["Das Haus ___ 1990 gebaut. (wurde/wurden)","wurde","ماضٍ + مفرد ← wurde."]]],
+["je … desto / egal ob","<div class='rule'>je + صيغة التفضيل + جملة فرعية (الفعل في الآخر)، ثم desto + صيغة التفضيل + الفعل في المرتبة الثانية.</div><div class='rule'>egal ob … oder … = سواء … أم …: جملة فرعية، الفعل في الآخر.</div>",
+[["Je mehr du übst, desto besser sprichst du.","كلما تمرّنتَ أكثر، تكلمتَ أفضل."],["Je älter man wird, desto ruhiger wird man.","كلما كبر الإنسان صار أهدأ."],["Egal ob er kommt oder nicht, wir fangen an.","سواء جاء أم لا، سنبدأ."]],
+[["Je älter man wird, ___ ruhiger wird man.","desto","الجملة الثانية تبدأ بـ desto."],["Je mehr du lernst, desto ___ wirst du. (gut)","besser","التفضيل من gut هو besser (شاذ)."],["Egal ___ es regnet oder nicht, wir gehen.","ob","التركيب: egal ob … oder …"]]],
+["da vs obwohl","كلاهما يُدخل جملة فرعية (الفعل في الآخر).<div class='rule'>da = لأن / بما أن (سبب معروف)<br>obwohl = رغم أن (تناقض)</div>إذا جاءت الفرعية أولًا بدأت الرئيسية بالفعل: Da es regnet, bleibe ich…",
+[["Da es regnet, bleibe ich zu Hause.","بما أن المطر ينزل، سأبقى في البيت."],["Obwohl es regnet, gehe ich spazieren.","رغم أن المطر ينزل، أخرج للتنزه."]],
+[["___ ich müde bin, gehe ich nicht ins Kino.","da","السبب (التعب) يفسّر عدم الذهاب ← da."],["___ er krank ist, kommt er zur Arbeit.","obwohl","تناقض: مريض ومع ذلك جاء ← obwohl."],["Obwohl er Geld hat, ___ er nichts. (kaufen)","kauft","الفرعية أولًا ← الفعل قبل الفاعل: kauft er."]]],
+["Temporale Nebensätze","<div class='rule'>als: ماضٍ، مرة واحدة<br>wenn: تكرار / حاضر / مستقبل<br>nachdem: بعد أن (+ Plusquamperfekt في الفرعية)<br>bevor: قبل أن · während: أثناء · seit: منذ</div>Plusquamperfekt = hatte/war + Partizip 2، والفعل في الآخر.",
+[["Als ich ein Kind war, wohnte ich in Casablanca.","عندما كنتُ طفلًا سكنتُ في الدار البيضاء."],["Nachdem ich gegessen hatte, bin ich gegangen.","بعد أن أكلتُ ذهبتُ."],["Wenn ich Zeit habe, lese ich.","كلما كان عندي وقت أقرأ."]],
+[["___ ich ein Kind war, spielte ich viel. (als/wenn)","als","ماضٍ ومرحلة محددة ← als."],["Nachdem er gegessen ___, ging er. (hatte/hat)","hatte","nachdem تتطلب Plusquamperfekt: hatte + Partizip 2."],["___ ich Zeit habe, lese ich. (als/wenn)","wenn","عادة في الحاضر ← wenn."]]],
+["lassen","lassen = يدع / يجعل غيره يفعل.<div class='rule'>ich lasse, du lässt, er lässt, wir lassen…<br>+ مصدر في الآخر (بلا zu).<br>بديل Passiv: sich + lassen + مصدر (= يمكن).</div>",
+[["Ich lasse mein Auto reparieren.","أُصلح سيارتي (عند غيري)."],["Er lässt sich die Haare schneiden.","يقصّ شعره (عند الحلاق)."],["Das Problem lässt sich leicht lösen.","يمكن حلّ المشكلة بسهولة."]],
+[["Ich ___ mir die Haare schneiden. (lassen)","lasse","ich ← lasse."],["Das Problem ___ sich lösen. (lassen)","lässt","er/sie/es ← lässt (a تصبح ä)."],["Wir lassen das Essen ___. (liefern)","liefern","lassen + مصدر بلا zu."]]],
+["Relativsätze","الضمائر الموصولة: der/die/das. وللملكية (Genitiv):<div class='rule'>dessen = مذكر / محايد<br>deren = مؤنث / جمع</div>بعد dessen/deren لا تأتي أداة تعريف.<br>الجملة الموصولة بـ was تأتي بعد alles, etwas, nichts, das Beste.",
+[["Die Frau, deren Hund auf dem Boden liegt, schaut zum Gebäude.","المرأة التي كلبها ملقى على الأرض تنظر إلى المبنى."],["Der Mann, dessen Auto kaputt ist, ruft an.","الرجل الذي سيارته معطلة يتصل."],["Alles, was er sagt, stimmt.","كل ما يقوله صحيح."]],
+[["Das Kind, ___ Mutter Ärztin ist, ist nett.","dessen","Kind محايد ← dessen."],["Die Leute, ___ Haus verkauft wurde, ziehen um.","deren","Leute جمع ← deren."],["Alles, ___ ich weiß, sage ich dir.","was","بعد alles ← was."]]],
+["Präteritum","يُستعمل في الكتابة والسرد.<div class='rule'>منتظم: الجذر + te (machen → machte)<br>شاذ: يتغير الجذر (gehen → ging)<br>sein → war · haben → hatte</div>",
+[["Gestern ging ich zur Schule.","أمس ذهبتُ إلى المدرسة."],["Er hatte viel Zeit.","كان عنده وقت كثير."],["Sie kaufte ein neues Auto.","اشترت سيارة جديدة."]],
+[["Gestern ___ ich zur Schule. (gehen)","ging","gehen شاذ ← ging."],["Er ___ viel Zeit. (haben)","hatte","haben ← hatte."],["Sie ___ das Auto. (kaufen)","kaufte","kaufen منتظم ← kaufte."]]],
+["Verben mit Präpositionen","لكل فعل حرف جر خاص وحالة إعرابية، فاحفظ الفعل مع حرف الجر.<div class='rule'>sich sehnen nach + Dativ<br>sich einsetzen für + Akkusativ<br>warten auf + Akkusativ</div>",
+[["Ich sehne mich nach dem Urlaub.","أشتاق إلى العطلة."],["Er setzt sich für die Umwelt ein.","يدافع عن البيئة."],["Wir warten auf den Bus.","ننتظر الحافلة."]],
+[["Ich sehne mich ___ meiner Familie.","nach","sich sehnen nach + Dativ."],["Sie setzt sich ___ Frauenrechte ein.","für","sich einsetzen für + Akkusativ."],["Wir warten ___ den Bus.","auf","warten auf + Akkusativ."]]],
+["Konjunktiv 1 (indirekte Rede)","يُستعمل لنقل كلام الغير (indirekte Rede).<div class='rule'>الصيغة: الجذر + e (er sage, er komme, er fahre)<br>haben ← habe · sein ← sei · werden ← werde</div>",
+[["Er sagt, er habe keine Zeit.","يقول إنه ليس عنده وقت."],["Sie sagt, er sei krank.","تقول إنه مريض."]],
+[["Er sagt, er ___ keine Zeit. (haben, Konjunktiv 1)","habe","er + haben ← habe."],["Sie sagt, er ___ krank. (sein)","sei","sein شاذ: sei."],["Er sagt, sie ___ nach Rabat. (fahren)","fahre","الجذر fahr + e."]]],
+["Perfekt mit zu / haben+zu, sein+zu","<div class='rule'>haben + zu + مصدر = يجب / عندي أن (müssen)<br>sein + zu + مصدر = يمكن / يجب أن يُفعل (معنى المبني للمجهول)</div>",
+[["Ich habe noch viel zu erledigen.","عندي الكثير لأنجزه."],["Das Problem ist leicht zu lösen.","المشكلة سهلة الحل."]],
+[["Das Problem ist leicht ___ lösen.","zu","sein + zu + مصدر."],["Ich habe noch viel ___ tun.","zu","haben + zu + مصدر."],["Die Aufgabe ist heute ___ erledigen.","zu","sein + zu: يجب إنجاز المهمة."]]],
+["besser / lieber / bevorzugen","<div class='rule'>lieber = أفضّل (gern ← lieber ← am liebsten)<br>besser = أفضل جودةً أو قدرةً (gut ← besser)<br>bevorzugen + Akkusativ = يفضّل</div>",
+[["Ich trinke lieber Tee als Kaffee.","أفضّل شرب الشاي على القهوة."],["Er spricht besser Deutsch als ich.","يتكلم الألمانية أفضل مني."],["Ich bevorzuge Tee.","أفضّل الشاي."]],
+[["Ich trinke ___ Tee als Kaffee. (besser/lieber)","lieber","تفضيل ← lieber."],["Er spricht ___ Deutsch als ich. (besser/lieber)","besser","قدرة ← besser."],["Ich ___ Tee. (bevorzugen)","bevorzuge","ich ← bevorzuge."]]],
+["erst / mithilfe / indem","<div class='rule'>erst = فقط / لم يحن بعد (Es ist erst 8 Uhr)<br>mithilfe + Genitiv = بمساعدة<br>indem + جملة فرعية = عن طريق (الفعل في الآخر)</div>",
+[["Es ist erst 8 Uhr.","الساعة الثامنة فقط."],["Mithilfe des Wörterbuchs verstehe ich den Text.","بمساعدة القاموس أفهم النص."],["Man lernt, indem man übt.","يتعلم المرء عن طريق التمرّن."]],
+[["Man lernt Deutsch, ___ man viel übt.","indem","طريقة ← indem."],["Es ist ___ 8 Uhr.","erst","ما زال مبكرًا ← erst."],["___ des Wörterbuchs verstehe ich den Text.","mithilfe","mithilfe + Genitiv."]]],
+["brauchen … zu · Wer … · gleich","<div class='rule'>brauchen (nicht) … zu: Du brauchst nicht zu kommen.<br>Wer X macht, … = من يفعل X …<br>Es ist besser, X zu machen als Y.</div>",
+[["Du brauchst nicht zu kommen.","لا تحتاج أن تأتي."],["Wer viel übt, wird besser.","من يتمرّن كثيرًا يتحسّن."],["Es ist besser, früh zu schlafen.","من الأفضل النوم باكرًا."]],
+[["Du brauchst nicht ___ kommen.","zu","brauchen + zu + مصدر."],["___ viel übt, wird besser.","wer","شخص عام ← wer."],["Es ist besser, früh ___ schlafen.","zu","مصدر مع zu."]]],
+["Mehrteilige Konnektoren","<div class='rule'>sowohl … als auch = كلاهما<br>weder … noch = لا … ولا<br>nicht nur … sondern auch = ليس فقط … بل أيضًا<br>entweder … oder = إما … أو · zwar … aber = صحيح … لكن</div>",
+[["Er spricht nicht nur Deutsch, sondern auch Englisch.","لا يتكلم الألمانية فقط بل الإنجليزية أيضًا."],["Weder Tee noch Kaffee mag ich.","لا أحب الشاي ولا القهوة."]],
+[["Er spricht nicht nur Deutsch, ___ auch Englisch.","sondern","nicht nur … sondern auch."],["Weder Tee ___ Kaffee mag ich.","noch","weder … noch."],["Sowohl Tee ___ auch Kaffee sind gut.","als","sowohl … als auch."]]],
+["Adjektivdeklination (Rappel)","بعد <b>der/die/das</b>: النهاية e (Nominativ) أو <b>en</b> (Akkusativ مذكر، Dativ، الجمع). بعد <b>ein</b>: <b>er</b> (مذكر)، <b>e</b> (مؤنث)، <b>es</b> (محايد).",
+[["Ich sehe den guten Mann.","أرى الرجل الطيب."],["Das ist eine gute Idee.","هذه فكرة جيدة."],["Er hat ein neues Auto.","عنده سيارة جديدة."]],
+[["Ich sehe den ___ Mann. (gut)","guten","Akkusativ مذكر ← en."],["Das ist eine ___ Idee. (gut)","gute","eine + مؤنث ← e."],["Er hat ein ___ Auto. (neu)","neues","ein + محايد ← es."]]],
+["Sprechen: Meinung & Präsentation","عبارات للنقاش والعرض:<div class='rule'>Meiner Meinung nach … · Ich bin der Meinung, dass …<br>Ein Vorteil / Nachteil ist … · Einerseits … andererseits …<br>Ich stimme dir zu · Da bin ich anderer Meinung</div>",
+[["Meiner Meinung nach ist das richtig.","في رأيي هذا صحيح."],["Einerseits ist es praktisch, andererseits teuer.","من جهة هو عملي ومن جهة أخرى غالٍ."]],
+[["Meiner ___ nach ist das richtig.","meinung","Meiner Meinung nach."],["Ich bin der ___, dass es wichtig ist.","meinung","Ich bin der Meinung, dass."]]]
+];
+const VR=[
+["Vokabelliste B1","beitragen|يساهم;;anbieten|يعرض;;der Unterhalt|النفقة / المعيشة;;schonen|يحافظ على / يرفق بـ;;fordern|يطالب;;fördern|يدعم / يشجّع;;die Erfahrung|التجربة;;zustimmen|يوافق;;erklären|يشرح;;der Vorschlag|الاقتراح"],
+["Autos & Verkehr","der Führerschein|رخصة القيادة;;der Unfall|الحادث;;die Kreuzung|التقاطع;;die Geschwindigkeit|السرعة;;die Ampel|إشارة المرور;;der Stau|الازدحام;;tanken|يملأ الوقود;;parken|يركن;;die Panne|العطل;;der Verkehr|حركة المرور"],
+["Staat & Politik","der Staat|الدولة;;die Regierung|الحكومة;;die Partei|الحزب;;die Wahl|الانتخاب;;der Bundeskanzler|المستشار;;das Gesetz|القانون;;die Mehrheit|الأغلبية;;die Opposition|المعارضة;;abstimmen|يصوّت;;der Bürger|المواطن"],
+["Krieg & Gewalt","der Krieg|الحرب;;der Frieden|السلام;;die Gewalt|العنف;;der Angriff|الهجوم;;die Waffe|السلاح;;der Soldat|الجندي;;der Flüchtling|اللاجئ;;flüchten|يهرب / يفرّ;;verletzen|يجرح;;schützen|يحمي"],
+["Reisen","der Urlaub|العطلة;;das Reisebüro|وكالة السفر;;buchen|يحجز;;das Gepäck|الأمتعة;;die Unterkunft|مكان الإقامة;;die Sehenswürdigkeit|المعلم السياحي;;verreisen|يسافر;;spontan|عفوي / ارتجالي;;sorgfältig|بعناية;;der Reisepass|جواز السفر"],
+["Zug & Bahnhof","der Bahnhof|محطة القطار;;das Gleis|الرصيف / السكة;;die Verspätung|التأخير;;umsteigen|يغيّر القطار;;die Fahrkarte|تذكرة السفر;;der Fahrplan|جدول الرحلات;;der Zug|القطار;;abfahren|ينطلق;;ankommen|يصل;;der Schaffner|مراقب التذاكر"],
+["Geräte & Erfindungen","das Gerät|الجهاز;;die Erfindung|الاختراع;;erfinden|يخترع;;die Maschine|الآلة;;der Akku|البطارية;;das Ladegerät|الشاحن;;funktionieren|يعمل (بشكل سليم);;kaputt|معطّل;;benutzen|يستعمل;;die Technik|التقنية"],
+["Beziehungen","die Beziehung|العلاقة;;die Freundschaft|الصداقة;;der Partner|الشريك;;sich verlieben|يقع في الحب;;sich streiten|يتشاجر;;sich vertragen|يتصالح / ينسجم;;das Vertrauen|الثقة;;die Hochzeit|الزفاف;;sich trennen|ينفصل;;heiraten|يتزوج"],
+["Veränderungen & Ziele","vorhaben|ينوي;;sich sehnen nach|يشتاق إلى;;sich einsetzen für|يدافع عن / يناضل من أجل;;das Ziel|الهدف;;erreichen|يحقق / يصل إلى;;die Veränderung|التغيير;;sich verändern|يتغيّر;;der Wunsch|الأمنية;;das Anliegen|الطلب / القضية;;die Absicht|النية"],
+["Gesetze & Verbrechen","das Gesetz|القانون;;das Verbrechen|الجريمة;;der Täter|الجاني;;das Opfer|الضحية;;die Strafe|العقوبة;;die Polizei|الشرطة;;das Gericht|المحكمة;;verbieten|يمنع;;erlauben|يسمح;;die Anzeige|البلاغ / الشكوى"]
+];
+const V=VR.map(([t,s])=>[t,s.split(';;').map(x=>x.split('|'))]);
+const PRV=[["Übung macht den Meister.","التكرار يعلّم الشطّار."],["Aller Anfang ist schwer.","كل بداية صعبة."],["Wer rastet, der rostet.","من يتوقف يصدأ."],["Morgenstund hat Gold im Mund.","من بكّر ظفر (الصباح مليء بالخير)."],["Ohne Fleiß kein Preis.","لا جائزة بلا اجتهاد (من جدّ وجد)."],["Der Apfel fällt nicht weit vom Stamm.","هذا الشبل من ذاك الأسد."],["Reden ist Silber, Schweigen ist Gold.","الكلام من فضة والسكوت من ذهب."],["Lügen haben kurze Beine.","حبل الكذب قصير."],["Aus den Augen, aus dem Sinn.","البعيد عن العين بعيد عن القلب."],["Ende gut, alles gut.","الأمور بخواتيمها."]];
+const SS=[["Ich habe meinen Führerschein vor zwei Jahren gemacht.","حصلتُ على رخصة القيادة قبل سنتين."],["Der Unfall passierte an einer Kreuzung.","وقع الحادث عند تقاطع."],["Die Regierung bietet den Bürgern neue Programme an.","تقدّم الحكومة للمواطنين برامج جديدة."],["Jeder sollte zum Umweltschutz beitragen.","ينبغي على كل شخص أن يساهم في حماية البيئة."],["Wir müssen die Natur schonen.","يجب أن نحافظ على الطبيعة."],["Der Zug hat zehn Minuten Verspätung.","القطار متأخر عشر دقائق."],["Im Urlaub möchte ich spontan verreisen.","في العطلة أريد أن أسافر بشكل عفوي."],["Er setzt sich für Frauenrechte ein.","يدافع عن حقوق المرأة."],["Die Erfindung des Handys hat unser Leben verändert.","غيّر اختراع الهاتف المحمول حياتنا."],["Vertrauen ist die Basis jeder Beziehung.","الثقة أساس كل علاقة."]];
+const exRows=a=>a.map(e=>`<div class="ex"><span>${e[0]}</span><span class="ar" lang="ar">${e[1]}</span></div>`).join('');
+V.push(["Konsum & Einkaufen","der Konsum|الاستهلاك;;bestellen|يطلب (عبر الإنترنت);;der Rabatt|التخفيض;;das Angebot|العرض;;die Werbung|الإعلان;;sparen|يوفّر;;bewusst|بوعي;;die Umwelt|البيئة;;der Verbraucher|المستهلك;;der Kauf|الشراء".split(';;').map(x=>x.split('|'))]);
+const TX=[
+[/Verkehr|Führerschein|Unfall/,"Der Führerschein","Lena ist 18 und macht ihren Führerschein. Die Theorieprüfung hat sie schon bestanden, aber die praktische Prüfung ist schwieriger. Gestern ist ihr Fahrlehrer plötzlich auf die Bremse getreten, weil ein Auto an der Kreuzung nicht gehalten hat. Zum Glück gab es keinen Unfall. Lena möchte die praktische Prüfung nächsten Monat machen.","الفكرة: ليما تتعلم القيادة، نجت من حادث وشيك وتريد اجتياز الامتحان العملي الشهر القادم.",[["Lena hat die Theorieprüfung bestanden.",1,"ذُكر ذلك صراحةً: schon bestanden."],["Gestern gab es einen schweren Unfall.",0,"النص يقول: Zum Glück gab es keinen Unfall."],["Lena möchte die praktische Prüfung nächsten Monat machen.",1,"ذُكر في آخر جملة."]]],
+[/Konsum/,"Konsumverhalten","Viele Menschen kaufen heute mehr, als sie brauchen. Im Internet geht das besonders schnell: Mit einem Klick ist das Produkt bestellt. Experten sagen, dass man vor dem Kauf immer fragen sollte: Brauche ich das wirklich? Wer bewusst einkauft, spart Geld und schont die Umwelt.","الفكرة: الشراء عبر الإنترنت سريع، والمستهلك الواعي يوفّر المال ويحمي البيئة.",[["Online einkaufen geht langsam.",0,"النص: besonders schnell."],["Bewusstes Einkaufen spart Geld.",1,"النص: spart Geld und schont die Umwelt."],["Experten empfehlen, vor dem Kauf nachzudenken.",1,"السؤال: Brauche ich das wirklich?"]]],
+[/Alm/,"Auf der Alm","Jedes Jahr im Sommer arbeitet Max drei Monate auf einer Alm in den Bergen. Er kümmert sich um die Kühe und macht Käse. Es gibt dort weder Strom noch Internet, aber Max liebt die Ruhe. Im Herbst kehrt er ins Tal zurück und freut sich auf eine warme Dusche.","الفكرة: ماكس يعمل صيفًا في مرعى جبلي بلا كهرباء ولا إنترنت ويحب الهدوء.",[["Max arbeitet im Winter auf der Alm.",0,"النص: im Sommer."],["Auf der Alm gibt es kein Internet.",1,"weder Strom noch Internet."],["Max macht Käse.",1,"ذُكر: macht Käse."]]],
+[/Beziehung/,"Beziehungen","Eine gute Beziehung braucht Vertrauen und Zeit. Paare, die offen miteinander sprechen, streiten sich seltener. Auch Freundschaften brauchen Pflege: Wer sich nie meldet, verliert Freunde. Heute lernen sich viele Menschen online kennen, aber ein persönliches Treffen bleibt wichtig.","الفكرة: العلاقات الجيدة تحتاج ثقة ووقتًا وحوارًا مفتوحًا، واللقاء الشخصي يبقى مهمًا.",[["Offene Gespräche helfen Paaren.",1,"Paare, die offen sprechen, streiten seltener."],["Freundschaften brauchen keine Pflege.",0,"النص: brauchen Pflege."],["Man lernt sich nur noch online kennen.",0,"النص يقول viele وليس الجميع، واللقاء الشخصي مهم."]]],
+[/Gesetze|Verbrechen/,"Gesetze und Verbrechen","Gesetze schützen die Bürger. Wer ein Verbrechen begeht, muss mit einer Strafe rechnen. Die Polizei ermittelt, und das Gericht entscheidet, ob der Täter schuldig ist. Viele Menschen sagen, dass strenge Strafen Verbrechen verhindern. Andere meinen, dass Bildung und Hilfe wichtiger sind.","الفكرة: القوانين تحمي المواطنين، والآراء تختلف بين العقوبات الصارمة والتعليم.",[["Das Gericht entscheidet über die Schuld.",1,"das Gericht entscheidet, ob der Täter schuldig ist."],["Alle wollen strengere Strafen.",0,"Andere meinen, dass Bildung wichtiger ist."],["Die Polizei ermittelt.",1,"ذُكر صراحةً."]]],
+[/Reisebüro/,"Im Reisebüro (Dialog)","Kundin: Guten Tag, ich möchte im Sommer verreisen. Haben Sie ein Angebot für Spanien? Mitarbeiter: Ja, eine Woche in Barcelona kostet 600 Euro, mit Hotel und Flug. Kundin: Das ist ein bisschen teuer. Gibt es etwas Günstigeres? Mitarbeiter: Wenn Sie früher buchen, bekommen Sie zehn Prozent Rabatt.","الفكرة: زبونة تريد السفر إلى إسبانيا وتسأل عن عرض أرخص، فيعرض عليها الموظف خصمًا عند الحجز المبكر.",[["Die Kundin will im Winter reisen.",0,"النص: im Sommer."],["Eine Woche Barcelona kostet 600 Euro mit Hotel und Flug.",1,"ذُكر السعر والخدمات."],["Früh buchen ist günstiger.",1,"zehn Prozent Rabatt."]]],
+[/ICE|Bahnhof/,"Am Bahnhof (Dialog)","Reisender: Entschuldigung, wann fährt der nächste ICE nach München? Schaffner: Um 14:15 Uhr von Gleis 7. Reisender: Hat er Verspätung? Schaffner: Ja, zehn Minuten. Sie müssen in Frankfurt nicht umsteigen.","الفكرة: مسافر يسأل عن القطار السريع إلى ميونخ؛ التأخير عشر دقائق ولا حاجة لتغيير القطار.",[["Der ICE fährt von Gleis 7.",1,"ذُكر: von Gleis 7."],["Der Zug ist pünktlich.",0,"الجواب: Ja, zehn Minuten Verspätung."],["In Frankfurt muss man umsteigen.",0,"nicht umsteigen."]]],
+[/Geräte|Erfindung/,"Geräte und Erfindungen","Das Smartphone ist eine der wichtigsten Erfindungen der letzten Jahre. Damit kann man telefonieren, fotografieren und im Internet suchen. Aber der Akku ist oft schon am Abend leer. Deshalb haben viele Leute immer ein Ladegerät dabei.","الفكرة: الهاتف الذكي اختراع مهم لكن بطاريته تفرغ بسرعة، لذلك يحمل الناس شاحنًا.",[["Man kann mit dem Smartphone fotografieren.",1,"ذُكر: fotografieren."],["Der Akku hält immer eine Woche.",0,"النص: oft schon am Abend leer."]]]
+];
+const SP=[
+[/Urlaubstyp|Wohin willst du/,"Urlaubstyp","Was ist dein Urlaubstyp? Planst du alles sorgfältig oder machst du lieber alles spontan?","Ich bin eher der spontane Typ. Ich buche nur den Flug und suche mir vor Ort eine Unterkunft. Das hat den Vorteil, dass ich flexibel bin. Der Nachteil ist, dass es manchmal teurer wird.","أنا من النوع العفوي. أحجز الطيران فقط وأبحث عن مكان الإقامة هناك. الميزة أنني مرن، والعيب أن الأمر قد يصبح أغلى أحيانًا."],
+[/Führerschein|Unfall/,"Führerschein / Unfall","Erzähle von deinem Führerschein oder von einem Unfall.","Ich habe meinen Führerschein noch nicht, aber ich lerne gerade dafür. Neulich habe ich einen kleinen Unfall gesehen: Ein Auto ist an der Kreuzung gegen ein anderes gefahren. Zum Glück wurde niemand verletzt. Die Polizei kam schnell.","ليس عندي رخصة بعد لكنني أتعلّم. رأيت مؤخرًا حادثًا بسيطًا: اصطدمت سيارة بأخرى عند التقاطع. لحسن الحظ لم يُصب أحد، ووصلت الشرطة بسرعة."],
+[/Opferfest/,"Opferfest","Beschreibe ein Fest aus deinem Land.","Das Opferfest ist ein wichtiges Fest für Muslime. Die Familien treffen sich, ein Schaf wird geschlachtet, und das Fleisch wird mit Armen geteilt. Man trägt schöne Kleidung und besucht Verwandte. Für mich ist es ein Fest der Familie.","عيد الأضحى عيد مهم للمسلمين. تجتمع العائلات ويُذبح خروف ويُوزَّع اللحم على الفقراء. يرتدي الناس ملابس جميلة ويزورون الأقارب. هو بالنسبة لي عيد العائلة."],
+[/Gemeinsam etwas planen|Fahrradausflug|Bürgermeister|Dialog 1/,"Gemeinsam etwas planen","Plant gemeinsam einen Ausflug (z. B. mit dem Fahrrad).","Wie wäre es mit einem Ausflug am Samstag? Wir könnten um neun Uhr starten und am See Pause machen. Ich schlage vor, dass jeder etwas zu essen mitbringt. Was meinst du dazu? Passt dir das?","ما رأيك برحلة يوم السبت؟ يمكننا الانطلاق في التاسعة والاستراحة عند البحيرة. أقترح أن يحضر كل واحد طعامًا. ما رأيك؟ هل يناسبك ذلك؟"],
+[/Präsentation|Heimatland/,"Präsentation","Online Leute treffen oder spontan? Halte eine kurze Präsentation.","Heute möchte ich über das Thema „Online Leute treffen oder spontan?“ sprechen. Zuerst erzähle ich etwas über mein Heimatland. Dann berichte ich von meiner Erfahrung. Zum Schluss nenne ich Vor- und Nachteile. Meiner Meinung nach sind beide Wege wichtig.","أودّ اليوم أن أتحدث عن موضوع «مقابلة الناس عبر الإنترنت أم بشكل عفوي؟». أولًا أحكي عن بلدي، ثم عن تجربتي، وفي النهاية أذكر المزايا والعيوب. في رأيي الطريقتان مهمتان."],
+[/Protest|Dafür/,"Protest zeigen","Wie kann man Protest zeigen?","Man kann Protest zeigen, indem man demonstriert oder eine Petition unterschreibt. Ich finde friedliche Demonstrationen wichtig, weil sie Politiker erreichen. Allerdings sollte man keine Gewalt anwenden.","يمكن التعبير عن الاحتجاج بالتظاهر أو بالتوقيع على عريضة. أرى أن المظاهرات السلمية مهمة لأنها تصل إلى السياسيين، لكن لا ينبغي استعمال العنف."],
+[/Konsum/,"Konsumverhalten","Wie kaufst du ein? Online oder im Geschäft?","Ich kaufe oft online ein, weil es bequem ist. Trotzdem versuche ich, nur zu kaufen, was ich brauche. Wer bewusst einkauft, spart Geld und schont die Umwelt.","أشتري غالبًا عبر الإنترنت لأنه مريح. ومع ذلك أحاول ألا أشتري إلا ما أحتاجه. من يشتري بوعي يوفّر المال ويحمي البيئة."]
+];
+L.push(["Konjunktiv 2 & Plusquamperfekt","Konjunktiv 2 للتمنّي والاقتراح والطلب المؤدّب.<div class='rule'>würde + مصدر (ich würde gehen)<br>hätte / wäre / könnte / sollte / müsste<br>للماضي: hätte/wäre + Partizip 2 (ich hätte gelernt)</div>Plusquamperfekt = hatte/war + Partizip 2 (ماضٍ سابق لماضٍ آخر).",[["Ich würde gern nach Deutschland reisen.","أودّ السفر إلى ألمانيا."],["Wenn ich Zeit hätte, würde ich lesen.","لو كان عندي وقت لقرأت."],["Du könntest mehr üben.","يمكنك أن تتمرّن أكثر."]],[["Wenn ich reich ___, würde ich reisen. (sein)","wäre","تمنٍّ غير واقعي ← wäre."],["Du ___ mehr üben. (sollen, Konjunktiv 2)","solltest","اقتراح مؤدّب ← solltest."],["Ich ___ gern ein Eis essen. (würde/wurde)","würde","رغبة ← würde + مصدر."]]]);
+const GL={G:'مراجعة القواعد',H:'نصائح الاستماع',L:'نصائح القراءة',S:'هيكل التحدّث',W:'قوالب الكتابة'};
+const GEN={
+G:"<div class='rule'>راجع المواضيع التي مرّت: Passiv · Partizip 2 · Mehrteilige Konnektoren · da/obwohl · Temporale Nebensätze · Relativsätze · Präteritum · Konjunktiv 1 و2 · Verben mit Präpositionen · Adjektivdeklination · lassen.</div>افتح تبويب «كل الدروس» وحلّ تمارين كل درس دون النظر إلى الحل، ثم أعد الدروس التي أخطأت فيها.",
+H:"<div class='rule'>اقرأ الأسئلة أولًا وتوقّع الكلمات المفتاحية.<br>يُسمع النص غالبًا مرتين: في الأولى الفكرة العامة، وفي الثانية التفاصيل.<br>لا تتوقف عند كلمة لم تفهمها وتابع.<br>دوّن الكلمات المفتاحية أثناء الاستماع.</div>للتدرّب افتح نصوص الاستماع (🔊) في هذا البرنامج. أما الملفات الصوتية الرسمية (Netzwerk neu، Goethe، ÖSD) فاستعمل الملفات التي لديك.",
+L:"<div class='rule'>اقرأ الأسئلة قبل النص ثم ابحث عن الكلمات المفتاحية.<br>لا تحتاج إلى فهم كل كلمة: استنتج المعنى من السياق (Bedeutungen erschließen).<br>انتبه للكلمات المنفية والرابطة (aber, obwohl, deshalb).<br>راجع الجواب بإيجاد الجملة المطابقة في النص.</div>تدرّب بالنصوص القصيرة في هذا البرنامج، واستعمل ملفات Prüfung 9–15 للنماذج الكاملة.",
+S:"<div class='rule'>ابنِ إجابتك: مقدمة ← رأي ← مثال ← مزايا/عيوب ← خاتمة.</div>"+exRows([["Ich möchte über … sprechen.","أودّ أن أتحدث عن …"],["Meiner Meinung nach …","في رأيي …"],["Zum Beispiel …","على سبيل المثال …"],["Ein Vorteil ist, dass …","ميزة ذلك أنّ …"],["Ein Nachteil ist, dass …","عيب ذلك أنّ …"],["Da stimme ich dir zu. / Da bin ich anderer Meinung.","أوافقك. / لي رأي مختلف."],["Zusammenfassend kann man sagen, dass …","باختصار يمكن القول إنّ …"]]),
+W:"<div class='rule'>رسالة غير رسمية: Liebe/r … ← الشكر ← السبب ← الطلب ← Viele Grüße.<br>رسالة رسمية: Sehr geehrte Damen und Herren ← السبب ← الطلب ← Mit freundlichen Grüßen.</div>"+exRows([["Vielen Dank für deine E-Mail.","شكرًا على رسالتك."],["Ich schreibe dir, weil …","أكتب إليك لأنّ …"],["Ich würde mich freuen, wenn …","يسعدني إذا …"],["Sehr geehrte Damen und Herren, ich schreibe Ihnen, weil …","حضرات السيدات والسادة، أكتب إليكم لأنّ …"],["Könnten Sie mir bitte … mitteilen?","هل يمكنكم إبلاغي بـ … من فضلكم؟"],["Mit freundlichen Grüßen","مع خالص التحية"]])};
+const txt=i=>{const q=TX[i];return`<div class="les"><h3>${q[1]}</h3><p class="de" dir="ltr">${q[2]}</p><button class="dl" data-say="t${i}">🔊 استمع</button><p>${q[3]}</p>${q[4].map((s,k)=>`<div class="q"><p dir="ltr">${s[0]}</p><div class="row"><button data-tf="${i}-${k}-1">richtig</button><button data-tf="${i}-${k}-0">falsch</button></div><div class="fb" id="tf${i}-${k}"></div></div>`).join('')}</div>`};
+const spk=i=>{const s=SP[i];return`<div class="les"><h3>${s[1]}</h3><h4>المهمة</h4><p class="de" dir="ltr">${s[2]}</p><h4>إجابة نموذجية</h4><div class="ex"><span>${s[3]}</span><span class="ar" lang="ar">${s[4]}</span></div><button class="dl" data-say="k${i}">🔊 استمع</button></div>`};
+const gen=g=>`<div class="les"><h3>${GL[g]}</h3>${GEN[g]}</div>`;
+function say(x){try{const s=x[0]==='t'?TX[+x.slice(1)][2]:SP[+x.slice(1)][3];speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang='de-DE';u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+function tf(id){const [i,k,v]=id.split('-'),q=TX[i][4][k],f=document.getElementById('tf'+i+'-'+k),ok=(+v)===q[1];f.className='fb '+(ok?'ok':'no');f.innerHTML=(ok?'صحيح! ':'خطأ. ')+q[2]}
+
+const ARX=/[\u0600-\u06FF]/,DTX=/^\d{1,2}\.\d{1,2}\.\d{4}$/;
+const HDS=new Set(['Deutsch','Arabisch','Français','English','Beispiel','Beispielsatz','B1-Beispielsatz auf Deutsch','العربية','Struktur','Erklärung','Grammatikstruktur','Ausdruck','Unterschied','Redemittel','Verwendung']);
+function pA(L,d,o){let i=0;while(i<L.length){const A=k=>ARX.test(L[i+k]||'');
+ if(!ARX.test(L[i])&&A(1)){if(L[i+5]!==undefined&&!A(2)&&!A(3)&&!A(4)&&A(5)){o.push({d,de:L[i],ar:L[i+1],fr:L[i+2],en:L[i+3],ex:L[i+4],xa:L[i+5]});i+=6;continue}
+  o.push({d,de:L[i],ar:L[i+1]});i+=2;continue}i++}}
+function pB(L,d,o){let i=0;while(i<L.length){const A=k=>ARX.test(L[i+k]||'');
+ if(!A(0)&&!A(1)&&!A(2)&&A(3)&&L[i+4]&&!A(4)){o.push({d,de:L[i],en:L[i+1],fr:L[i+2],ar:L[i+3],ex:L[i+4]});i+=5}else i++}}
+function pT(L,d,o,cols,hasAr){
+ if(cols>=4||!hasAr){const c=cols||3;for(let i=0;i+c<=L.length;i+=c){const g=L.slice(i,i+c);o.push({d,de:g[0],note:g[1],ex:g[2],xa:g[3]})}}
+ else{let b=[];L.forEach(l=>{if(ARX.test(l)){if(b.length>1)o.push({d,de:b[0],ex:b[b.length-1],xa:l});else if(b.length)o.push({d,de:b[0],xa:l});b=[]}else b.push(l)})}}
+function parseDoc(txt){
+ const secs=[];let cur=null;
+ txt.split(/\r?\n/).forEach(r=>{const l=r.replace(/[\u200e\u200f]/g,'').trim();if(DTX.test(l)){cur={d:l.replace(/\.\d{4}$/,''),L:[]};secs.push(cur)}else if(l&&cur)cur.L.push(l)});
+ const out=[];
+ secs.forEach(s=>{let mode='A',cols=0,hasAr=0,seg=[],i=0;
+  const run=()=>{if(seg.length){({A:pA,B:pB,T:pT}[mode])(seg,s.d,out,cols,hasAr);seg=[]}};
+  while(i<s.L.length){const l=s.L[i];
+   if(HDS.has(l)){run();const h=[];while(i<s.L.length&&HDS.has(s.L[i]))h.push(s.L[i++]);
+    if(h.includes('Deutsch'))mode=h.includes('Arabisch')?'A':'B';else{mode='T';cols=h.length;hasAr=h.includes('العربية')?1:0}}
+   else{seg.push(l);i++}}
+  run()});
+ const seen=new Set();return out.filter(e=>{const k=e.de+'|'+(e.ar||'')+'|'+(e.ex||'');if(seen.has(k))return false;seen.add(k);return true})}
+const esc=s=>String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+let DAYS=[],WE=[],WS={d:0,done:[]},showImp=false,wtest=false,wmsg='';
+try{WE=JSON.parse(localStorage.getItem('b1w')||'[]');WS=JSON.parse(localStorage.getItem('b1wd')||'{"d":0,"done":[]}')}catch(e){}
+const wsave=()=>{try{localStorage.setItem('b1wd',JSON.stringify(WS))}catch(e){}};
+function wsay(s){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang='de-DE';u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
+function wimport(){const t=document.getElementById('imp').value,r=parseDoc(t);
+ if(!r.length){document.getElementById('impmsg').textContent='لم أجد كلمات. تأكد أن النص يبدأ بالتاريخ (مثل 8.6.2026) ثم Deutsch / Arabisch …';return}
+ WE=r;WS={d:0,done:[]};wbuild();wmsg='تم استخراج '+r.length+' كلمة وعبارة في '+DAYS.length+' يومًا (10 كلمات في اليوم).';try{localStorage.setItem('b1w',JSON.stringify(r));wsave()}catch(e){wmsg='تعذّر الحفظ على هذا الجهاز؛ سيبقى المحتوى حتى تغلق الصفحة.'}
+ showImp=false;render()}
+function wweek(d){const [a,b]=d.split('.').map(Number),m=b===1?7:b;return Math.max(0,Math.min(10,Math.floor((Date.UTC(2026,m-1,a)-Date.UTC(2026,5,8))/6048e5)+1))}
+function wbuild(){const g={};WE.forEach((e,i)=>{e._i=i;const w=wweek(e.d);(g[w]=g[w]||[]).push(e)});DAYS=[];Object.keys(g).map(Number).sort((a,b)=>a-b).forEach(w=>{for(let i=0;i<g[w].length;i+=10)DAYS.push({w,i:i/10+1,n:Math.ceil(g[w].length/10),a:g[w].slice(i,i+10)})})}
+const wlab=w=>w?'الأسبوع '+w:'تمهيدي';
+function wordsView(){
+ if(!WE.length||showImp)return `<div class="card"><h3>استيراد قائمة الكلمات</h3><p>١) في Google Docs حدّد كل النص وانسخه (أو نزّله ملف TXT).<br>٢) الصقه في الخانة، أو اختر الملف.<br>٣) اضغط «حلّل وقسّم».</p><textarea id="imp" rows="7" dir="ltr" placeholder="8.6.2026&#10;Deutsch&#10;Arabisch …"></textarea><div class="row"><input type="file" id="impf" accept=".txt,text/plain" aria-label="ملف TXT"></div><div class="row" style="margin-top:8px"><button data-wimp="1">حلّل وقسّم</button>${WE.length?'<button data-wre="0">إلغاء</button>':''}</div><div class="fb" id="impmsg">${wmsg}</div></div>`;
+ const N=DAYS.length,d=Math.min(WS.d,N-1),X=DAYS[d],a=X.a,dn=WS.done.includes(d),m=wmsg;wmsg='';
+ const ws=[...new Set(DAYS.map(x=>x.w))];
+ const cards=a.map(e=>`<div class="card"><div class="wh"><b dir="ltr">${esc(e.de)}</b><button class="dl" data-ws="${e._i}|d" aria-label="استمع">🔊</button><span class="wd">${esc(e.d)}</span></div>${e.ar?`<div class="ar" lang="ar">${esc(e.ar)}</div>`:''}${e.note?`<div class="nt" dir="auto">${esc(e.note)}</div>`:''}${e.fr||e.en?`<div class="fe" dir="ltr">${esc([e.fr,e.en].filter(Boolean).join(' · '))}</div>`:''}${e.ex?`<div class="ex2" dir="ltr">${esc(e.ex)} <button class="dl" data-ws="${e._i}|x" aria-label="استمع">🔊</button></div>`:''}${e.xa?`<div class="ar" lang="ar">${esc(e.xa)}</div>`:''}</div>`).join('');
+ return `<nav>${ws.map(w=>`<button data-ww="${w}" ${w===X.w?'aria-current="true"':''}>${wlab(w)}</button>`).join('')}</nav>${m?`<div class="rev">${esc(m)}</div>`:''}<div class="card"><div class="lh">${wlab(X.w)} · اليوم ${X.i} من ${X.n} <small>(${esc(a[0].d)} → ${esc(a[a.length-1].d)})</small></div><div class="row"><button data-wn="-1">السابق</button><select data-wsel="1" aria-label="اليوم">${DAYS.map((x,i)=>`<option value="${i}" ${i===d?'selected':''}>${wlab(x.w)} · يوم ${x.i}${WS.done.includes(i)?' ✓':''}</option>`).join('')}</select><button data-wn="1">التالي</button></div><div class="row" style="margin-top:8px"><button data-wtest="1">${wtest?'إظهار الترجمة':'اختبر نفسي'}</button><button data-wdone="1">${dn?'ألغِ علامة الإتمام':'أتممتُ هذا اليوم ✓'}</button></div><div class="pct">أتممتَ ${WS.done.length} من ${N} يومًا · ${WE.length} كلمة وعبارة</div></div><div class="wl ${wtest?'hide':''}">${cards}</div><div class="row"><button data-wre="1">إعادة استيراد المستند</button></div>`}
+wbuild();
+
+const $=s=>document.querySelector(s);
+const TAGS={G:'قواعد',V:'مفردات',S:'تحدّث',L:'قراءة',H:'استماع',W:'كتابة',T:'اختبار'};
+const MAP=[[/Partizip/,0],[/Passiv/,1],[/desto|egal ob|Mehrteilige/,[2,14]],[/da vs obwohl|da \/ obwohl/,3],[/Temporale|Plusquamperfekt/,4],[/lassen/,5],[/Relativs/,6],[/Präteritum/,7],[/Präpositionen|Verben und Adj|sehnen/,8],[/Konjunktiv 1|Konjunktiv1/,9],[/K2PQP|Konjunktiv 2/,17],[/Perfekt mit zu|zu haben\/sein/,10],[/besser vs lieber/,11],[/erst, mithilfe/,12],[/brauchen|Wer X|Es ist besser/,13],[/Adjektivdeklination/,15],[/Redemittel|Präsentation|Meinung/,16]];
+const VM=[[/Konsum/,10],[/Autos/,1],[/Staat|Politik|Parteien/,2],[/Krieg|Gewalt/,3],[/Zug|Bahnhof/,5],[/Geräte|Erfindung/,6],[/Beziehung/,7],[/Woche 5|Veränderung/,8],[/Gesetze|Verbrechen/,9],[/Reise|Urlaub/,4],[/beitragen|Vokabelliste/,0]];
+const FB=[0,0,3,5,7,8,0,2,6,9,9];
+const refs=(t,w,tg)=>{const r=new Set();MAP.forEach(([re,ix])=>{if(re.test(t))[].concat(ix).forEach(x=>r.add(x))});if(/Sprichw/.test(t))r.add('p');if(/10 Sätze/.test(t))r.add('s');if((/Vokabel|beitragen/.test(t)||tg==='V')&&tg!=='G'){const m=VM.find(([re])=>re.test(t));r.add('v'+(m?m[1]:(FB[w]||0)))}let hc=0;TX.forEach((x,i)=>{if(x[0].test(t)){r.add('t'+i);hc=1}});SP.forEach((x,i)=>{if(x[0].test(t)){r.add('k'+i);hc=1}});if('HLSW'.includes(tg)&&(tg==='W'||!hc))r.add('g'+tg);if(!r.size&&/Bootcamp|Grammatik/.test(t))r.add('gG');return[...r]};
+const lab=x=>{x=String(x);return x==='p'?'أمثال ألمانية':x==='s'?'10 جمل':x[0]==='v'?'مفردات: '+V[+x.slice(1)][0]:x[0]==='t'?'نص: '+TX[+x.slice(1)][1]:x[0]==='k'?'تحدّث: '+SP[+x.slice(1)][1]:x[0]==='g'?GL[x[1]]:'درس: '+L[+x][0]};
+const cont=x=>{x=String(x);if(x==='p')return`<div class="les"><h3>Sprichwörter</h3>${exRows(PRV)}</div>`;if(x==='s')return`<div class="les"><h3>10 Sätze</h3>${exRows(SS)}</div>`;if(x[0]==='v'){const v=V[+x.slice(1)];return`<div class="les"><h3>${v[0]}</h3><button class="dl" data-hide="1">اختبر نفسك</button><table class="vt">${v[1].map(r=>`<tr><td class="de">${r[0]}</td><td class="ar" lang="ar">${r[1]}</td></tr>`).join('')}</table></div>`}if(x[0]==='t')return txt(+x.slice(1));if(x[0]==='k')return spk(+x.slice(1));if(x[0]==='g')return gen(x[1]);return lesson(+x)};
+let S={},E={};try{S=JSON.parse(localStorage.getItem('b1p')||'{}');E=JSON.parse(localStorage.getItem('b1pe')||'{}')}catch(e){}
+const sv=()=>{try{localStorage.setItem('b1p',JSON.stringify(S));localStorage.setItem('b1pe',JSON.stringify(E))}catch(e){}};
+const RAP=[["Offen","","G|Temporale Nebensätze;;L|Märchen (Lesen + Sprechen);;G|Adjektivdeklination;;G|Passiv (Rappel)"]];
+let tab=(()=>{try{return localStorage.getItem('b1w')?'W':1}catch(e){return 1}})(),op=null;
+const items=raw=>raw.split(';;').map(x=>{const j=x.indexOf('|');return[x.slice(0,j),x.slice(j+1)]});
+const keys=ls=>{const k=[];ls.forEach(([l,d,r])=>items(r).forEach(([t],i)=>{if(t!=='OFF')k.push(l+'-'+i)}));return k};
+function lesson(i){const [t,ex,exs,qs]=L[i];return `<div class="les"><h3>${t}</h3>${ex}<h4>أمثلة</h4>${exs.map(e=>`<div class="ex"><span>${e[0]}</span><span class="ar" lang="ar">${e[1]}</span></div>`).join('')}<h4>تمارين (أجب أولًا ثم تحقّق)</h4>${qs.map((q,k)=>`<div class="q"><p dir="ltr">${q[0]}</p><div class="row"><input data-q="${i}-${k}" autocomplete="off" aria-label="الجواب" dir="ltr"><button data-chk="${i}-${k}">تحقّق</button></div><div class="fb" id="f${i}-${k}"></div></div>`).join('')}</div>`}
+function block(w,ls){return ls.map(([l,d,r])=>`<div class="card"><div class="lh">${w==='R'?'تذكيرات':l.replace('L','الدرس ')} <small>${d?d+'.2026':''}</small></div>${items(r).map(([t,tx],i)=>{
+ if(t==='OFF')return`<div class="off">${tx}</div>`;
+ const id=w+'-'+l+'-'+i,d2=!!S[id],rf=refs(tx,w,t);
+ return`<div class="it ${d2?'done':''}"><input type="checkbox" id="c${id}" data-id="${id}" ${d2?'checked':''}><span class="tag ${t}">${TAGS[t]}</span><label dir="auto" for="c${id}">${tx}</label>${rf.map(x=>`<button class="dl" data-o="${id}|${x}" aria-pressed="${op===id+'|'+x}">${lab(x)}</button>`).join('')}${rf.some(x=>op===id+'|'+x)?cont(op.split('|')[1]):''}</div>`}).join('')}</div>`).join('')}
+function prog(){const all=[];D.forEach(([w,ls])=>keys(ls).forEach(k=>all.push(w+'-'+k)));const a=all.filter(k=>S[k]).length;$('#pb').style.width=(all.length?a/all.length*100:0)+'%';
+ let s=`المجموع: ${a} / ${all.length} نشاطًا (${all.length?Math.round(a/all.length*100):0}%)`;
+ if(typeof tab==='number'){const ls=(D.find(d=>d[0]===tab)||[0,[]])[1],k=keys(ls).map(x=>tab+'-'+x);s+=` · الأسبوع ${tab}: ${k.filter(x=>S[x]).length} / ${k.length}`}
+ $('#pp').textContent=s}
+function render(){
+ $('#nav').innerHTML=`<button data-t="W" ${tab==='W'?'aria-current="true"':''}>كلمات اليوم</button>`+D.map(d=>`<button data-t="${d[0]}" ${tab===d[0]?'aria-current="true"':''}>الأسبوع ${d[0]}</button>`).join('')+`<button data-t="R" ${tab==='R'?'aria-current="true"':''}>تذكيرات</button><button data-t="D" ${tab==='D'?'aria-current="true"':''}>كل الدروس</button>`;
+ let h;
+ if(tab==='W')h=wordsView();else if(tab==='D')h=`<div class="lst">${[...L.map((l,i)=>[i,'درس: '+l[0]]),...V.map((v,i)=>['v'+i,'مفردات: '+v[0]]),...TX.map((x,i)=>['t'+i,'نص: '+x[1]]),...SP.map((x,i)=>['k'+i,'تحدّث: '+x[1]]),...['H','L','S','W','G'].map(g=>['g'+g,GL[g]]),['p','أمثال ألمانية'],['s','10 جمل']].map(([k,n])=>`<button data-all="${k}">${n}</button>`).join('')}</div>${op&&op.startsWith('all|')?cont(op.split('|')[1]):''}`;
+ else if(tab==='R')h=block('R',RAP);
+ else h=block(tab,(D.find(d=>d[0]===tab)||[0,[]])[1]);
+ $('#app').innerHTML=h;prog()}
+document.addEventListener('click',e=>{const a=e.target.closest('td.ar,.wl.hide .ar');if(a)a.classList.toggle('sh');const b=e.target.closest('button');if(!b)return;if(b.dataset.hide){b.nextElementSibling.classList.toggle('hide');return}if(b.dataset.say){say(b.dataset.say);return}if(b.dataset.ws){const [i,k]=b.dataset.ws.split('|');wsay(WE[+i][k==='d'?'de':'ex']);return}if(b.dataset.wn){WS.d=Math.max(0,Math.min(DAYS.length-1,WS.d+ +b.dataset.wn));wsave();wtest=false;render();scrollTo(0,0);return}if(b.dataset.wdone){const k=WS.done.indexOf(WS.d);k<0?WS.done.push(WS.d):WS.done.splice(k,1);wsave();render();return}if(b.dataset.wtest){wtest=!wtest;render();return}if(b.dataset.wre){showImp=b.dataset.wre==='1';render();return}if(b.dataset.ww){WS.d=Math.max(0,DAYS.findIndex(x=>x.w===+b.dataset.ww));wsave();wtest=false;render();scrollTo(0,0);return}if(b.dataset.wimp){wimport();return}if(b.dataset.tf){tf(b.dataset.tf);return}
+ if(b.dataset.t){tab=/^[RDW]$/.test(b.dataset.t)?b.dataset.t:+b.dataset.t;op=null;render()}
+ else if(b.dataset.o){op=op===b.dataset.o?null:b.dataset.o;render()}
+ else if(b.dataset.all){op=op==='all|'+b.dataset.all?null:'all|'+b.dataset.all;render()}
+ else if(b.dataset.chk)chk(b.dataset.chk)});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset.q)chk(e.target.dataset.q)});
+document.addEventListener('change',e=>{const c=e.target;if(c.id==='impf'){const f=c.files[0];if(f)f.text().then(x=>{document.getElementById('imp').value=x});return}if(c.dataset.wsel){WS.d=+c.value;wsave();wtest=false;render();scrollTo(0,0);return}if(c.dataset.id){c.checked?S[c.dataset.id]=1:delete S[c.dataset.id];sv();c.closest('.it').classList.toggle('done',c.checked);prog()}});
+const norm=s=>s.trim().toLowerCase().replace(/\s+/g,' ');
+function chk(id){const [i,k]=id.split('-'),q=L[i][3][k],inp=document.querySelector(`[data-q="${id}"]`),f=document.getElementById('f'+id);
+ if(!inp.value.trim()){f.className='fb';f.textContent='اكتب جوابك أولًا.';return}
+ const ok=q[1].split('/').some(a=>norm(a)===norm(inp.value));
+ f.className='fb '+(ok?'ok':'no');f.innerHTML=ok?`صحيح! ${q[2]}`:`خطأ. الجواب: <b dir="ltr">${q[1]}</b>. السبب: ${q[2]}`;E[id]=ok?1:0;sv()}
+render();
+</script>
+<script>
+(() => {
+  "use strict";
+  const KEYS=["b1p","b1pe","b1w","b1wd","b1srs","b1log","b1set","b1wr","b1ov"];
+  const $=id=>document.getElementById(id);
+  const getLocal=()=>Object.fromEntries(KEYS.map(k=>{try{return[k,JSON.parse(localStorage.getItem(k)||"null")]}catch(_){return[k,null]}}));
+  const setLocal=data=>KEYS.forEach(k=>{if(Object.prototype.hasOwnProperty.call(data||{},k)&&data[k]!==null)localStorage.setItem(k,JSON.stringify(data[k]))});
+  $("exportdata").addEventListener("click",()=>{const blob=new Blob([JSON.stringify({app:"Deutsch B1 Pro",version:2,exportedAt:new Date().toISOString(),data:getLocal()},null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="deutsch-b1-pro-backup.json";a.click();URL.revokeObjectURL(a.href)});
+  $("importdata").addEventListener("change",async e=>{const f=e.target.files?.[0];if(!f)return;try{const obj=JSON.parse(await f.text());if(!obj.data||typeof obj.data!=="object")throw new Error("ملف النسخة الاحتياطية غير صالح.");if(!confirm("سيتم استبدال التقدم المحلي بالنسخة المستوردة. هل تريد المتابعة؟"))return;setLocal(obj.data);if(typeof render==="function")render();alert("تم استيراد النسخة الاحتياطية.")}catch(err){alert("تعذّر الاستيراد: "+err.message)}e.target.value=""});
+  let installPrompt=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installPrompt=e;$("installapp").hidden=false});
+  $("installapp").addEventListener("click",async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$("installapp").hidden=true});
+  const savedTheme=localStorage.getItem("b1-theme");if(savedTheme)document.documentElement.dataset.theme=savedTheme;
+  $("themeToggle").addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=next;localStorage.setItem("b1-theme",next)});
+  if("serviceWorker" in navigator && /^https?:$/.test(location.protocol))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+})();
+</script>
+
+<script>
+(()=>{"use strict";
+const K={srs:"b1srs",log:"b1log",set:"b1set",wr:"b1wr",ov:"b1ov"};
+const ld=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(_){return d}};
+const sd=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
+let SR=ld(K.srs,{}),LG=ld(K.log,{}),ST=Object.assign({new:20,dir:"d",exam:"",rt:"20:00",rem:0,last:"",round:20,auto:0,fav:{}},ld(K.set,{})),WR=ld(K.wr,{});
+const DAY=864e5,pad=n=>String(n).padStart(2,"0");
+const ds=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const today=()=>ds(new Date());
+const log=(k,n=1)=>{const t=today();LG[t]=LG[t]||{};LG[t][k]=(LG[t][k]||0)+n;sd(K.log,LG)};
+const card=h=>`<div class="card">${h}</div>`;
+const pool=()=>{const m=new Map();V.forEach(([t,a])=>a.forEach(([de,ar])=>m.set(de,{de,ar:(OV[de]||{}).ar||ar,ex:(OV[de]||{}).ex||"",xa:""})));WE.forEach(w=>{if(w.de&&w.ar&&!m.has(w.de))m.set(w.de,{de:w.de,ar:(OV[w.de]||{}).ar||w.ar,ex:(OV[w.de]||{}).ex||w.ex||"",xa:w.xa||""})});return[...m.values()]};
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const act=d=>{const x=LG[d]||{};return (x.srs||0)+(x.q||0)+(x.tx||0)+(x.wr||0)+(x.sp||0)};
+let fs=null,qz=null,xm="menu",tx=null,wt=0,sp={i:0,m:0},tid=0,rec=null,chunks=[];
+
+/* ---------- SRS ---------- */
+let OV=ld(K.ov,{}),prev="X";
+function nx(c,q){c=c||{ef:2.5,n:0,i:0};if(q===0)return{i:0,ef:Math.max(1.3,c.ef-.2),n:0};
+ return{i:c.n===0?(q===3?8:2):Math.max(c.i+1,Math.round(c.i*c.ef*(q===3?1.5:1))),ef:q===3?c.ef+.1:c.ef,n:c.n+1}}
+const fmt=i=>i?i+" ي":"الآن";
+function mkQ(extra){const n=Date.now(),p=pool(),m=new Map(p.map(c=>[c.de,c])),intro=(LG[today()]||{}).nw||0;
+ const due=shuf(p.filter(c=>SR[c.de]&&!SR[c.de].sus&&SR[c.de].due<=n)).map(c=>c.de);
+ const nw=shuf(p.filter(c=>!SR[c.de])).slice(0,Math.max(0,ST.new+(extra||0)-intro)).map(c=>c.de);
+ const q=[...due,...nw].slice(0,ST.round||20);return{q,m,rv:0,n:0,tot:q.length,avail:due.length+nw.length,ed:0,mn:0,gs:0,sp:""}}
+function gr(q){const id=fs.q.shift();let c=SR[id];if(!c){c={ef:2.5,n:0,i:0,l:0};log("nw")}const r=nx(c,q);
+ if(q===0){c.l++;c.n=0;c.ef=r.ef;c.due=Date.now();fs.q.splice(Math.min(3,fs.q.length),0,id)}
+ else{const d0=new Date();d0.setHours(0,0,0,0);Object.assign(c,{i:r.i,ef:r.ef,n:r.n,due:d0.getTime()+r.i*DAY});fs.n++}
+ SR[id]=c;sd(K.srs,SR);log("srs");fs.rv=0;fs.ed=0;fs.mn=0}
+const qa=t=>esc(t).replace(/"/g,"&quot;");
+function vF(){if(!fs)fs=mkQ();const q=fs.q,cl=`<button class="ci" data-x="fc" aria-label="إغلاق">✕</button>`;
+ if(!q.length)return `<div class="ft">${cl}</div><div class="fcard back" style="cursor:default;margin-top:12px"><div class="fm"><div>🎉<br>خلصتي الجولة<br><small>راجعتي ${fs.n} بطاقة</small></div></div></div><div class="fg" style="grid-template-columns:1fr 1fr"><button style="background:#4488dd" data-x="fx">جولة جديدة</button><button style="background:#43968a" data-x="fc">إغلاق</button></div>`;
+ const id=q[0],c=fs.m.get(id),a=ST.dir==="a",rv=fs.rv,fv=ST.fav&&ST.fav[id];
+ const fe=c.ex?{ex:c.ex,xa:c.xa}:(findEx(c.de)||{}),exh=fe.ex?`<div class="fx" dir="ltr">${esc(fe.ex)}</div>`+(fe.xa?`<div class="fx x2" dir="rtl">${esc(fe.xa)}</div>`:""):`<div class="fx x2">✎ زيد مثال (Beispiel)</div>`;
+ const front=a?`<div class="fw" dir="rtl">${esc(c.ar)}</div>`:`<div class="fw" dir="ltr">Was bedeutet „${esc(c.de)}“?</div>`,back=a?`<div class="fw" dir="ltr">${esc(c.de)}</div>`+exh:`<div class="fw" dir="rtl">${esc(c.ar)}</div>`+exh;
+ const body=fs.ed?`<div class="fm" style="flex-direction:column;gap:10px"><input id="eA" value="${qa(c.ar)}" aria-label="المعنى"><input id="eX" dir="ltr" value="${qa(c.ex)}" placeholder="Beispielsatz" aria-label="مثال"><div class="row"><button class="xb" data-x="fsv">حفظ</button><button class="xb" data-x="fedit">إلغاء</button></div></div>`:`<div class="fm">${rv?back:front}</div>`;
+ const menu=fs.mn?`<div class="fmn"><button data-x="fsus">⏸ تعليق البطاقة (ما تبانش من جديد)</button><button data-x="frst">↺ إعادة تعيين البطاقة</button></div>`:"";
+ const opt=(v,l,c)=>`<option value="${v}" ${v==c?"selected":""}>${l}</option>`;
+ const gs=fs.gs?`<div class="fmn" style="top:64px"><label>الاتجاه<select data-xs="dir">${opt("d","ألماني ← عربي",ST.dir)}${opt("a","عربي ← ألماني",ST.dir)}</select></label><label>حجم الجولة<select data-xs="round">${[10,20,30,50].map(n=>opt(n,n,ST.round)).join("")}</select></label><label>بطاقات جديدة/يوم<select data-xs="new">${[5,10,15,20,30].map(n=>opt(n,n,ST.new)).join("")}</select></label></div>`:"";
+ const g=[[0,"#e05d55","أعد"],[2,"#427c3d","زوين"],[3,"#2f5fba","سهل"]].map(([k,col,t])=>`<button style="background:${col}" data-x="g|${k}">${t}<small>${fmt(nx(SR[id],k).i)}</small></button>`).join("");
+ return `<div class="ft">${cl}<button class="ci" data-x="fset" aria-label="إعدادات">⚙</button></div>${gs}<div class="fn">${Math.min(fs.n+1,fs.tot)} / ${fs.tot}</div><div class="fsub">هاد الجولة : ${fs.tot} · المتاحة : ${fs.avail}</div><div class="fpb"><i style="width:${fs.tot?fs.n/fs.tot*100:0}%"></i></div>
+<div class="fcard ${rv?"back":""}" data-x="flip"><div class="fa"><button class="ci" data-x="sy" aria-label="استمع">🔊</button><span>قراءة تلقائية للبطاقات</span><label class="sw"><input type="checkbox" data-xs="auto" ${ST.auto?"checked":""} aria-label="قراءة تلقائية"><i></i></label></div><div class="fb2"><span class="pill">${rv?"التعريف (الظهر)":"المصطلح (الوجه)"}</span><button class="ci" data-x="fav" aria-label="مفضلة">${fv?"♥":"♡"}</button><button class="ci" data-x="fedit" aria-label="تعديل">✎</button><button class="ci" data-x="fmore" aria-label="المزيد">⋯</button></div>${body}${menu}</div><div class="fg">${g}</div>`}
+
+/* ---------- Beispiele + Import ---------- */
+let EXI=null,IM=[],icf=0;
+const dnow=()=>{const n=new Date();return n.getDate()+"."+(n.getMonth()+1)};
+function exIdx(){if(!EXI){EXI=[];L.forEach(l=>l[2].forEach(x=>EXI.push([x[0],x[1]])));SS.forEach(x=>EXI.push([x[0],x[1]]));TX.forEach(t=>(t[2].match(/[^.!?]+[.!?]/g)||[]).forEach(x=>EXI.push([x.trim(),""])));SP.forEach(s=>(s[3].match(/[^.!?]+[.!?]/g)||[]).forEach(x=>EXI.push([x.trim(),""])))}return EXI}
+const EXD={"der Unterhalt": ["Er zahlt jeden Monat Unterhalt für seine Kinder.", "يدفع كل شهر نفقة لأولاده."], "fordern": ["Die Arbeiter fordern höhere Löhne.", "العمال يطالبون برواتب أعلى."], "fördern": ["Der Staat fördert junge Unternehmen.", "الدولة تدعم الشركات الناشئة."], "die Geschwindigkeit": ["Die Geschwindigkeit in der Stadt ist auf 50 km/h begrenzt.", "السرعة داخل المدينة محدودة بـ 50 كم/س."], "die Ampel": ["Bei Rot muss man an der Ampel warten.", "عند الضوء الأحمر يجب الانتظار عند إشارة المرور."], "der Stau": ["Wegen des Staus bin ich zu spät gekommen.", "بسبب الازدحام وصلتُ متأخرًا."], "tanken": ["Ich muss noch tanken, der Tank ist fast leer.", "يجب أن أملأ الوقود، الخزان شبه فارغ."], "parken": ["Hier darf man nicht parken.", "ممنوع الركن هنا."], "die Panne": ["Das Auto hatte auf der Autobahn eine Panne.", "تعطّلت السيارة على الطريق السريع."], "der Verkehr": ["Am Morgen ist der Verkehr besonders stark.", "حركة المرور قوية خاصة في الصباح."], "der Staat": ["Der Staat muss die Bürger schützen.", "على الدولة أن تحمي المواطنين."], "die Partei": ["Er ist Mitglied einer politischen Partei.", "هو عضو في حزب سياسي."], "die Wahl": ["Die Wahl findet im September statt.", "تجري الانتخابات في شتنبر."], "der Bundeskanzler": ["Der Bundeskanzler hält heute eine Rede.", "المستشار يلقي اليوم خطابًا."], "die Mehrheit": ["Die Mehrheit der Bürger hat dafür gestimmt.", "صوّتت أغلبية المواطنين لصالحه."], "die Opposition": ["Die Opposition kritisiert den Plan der Regierung.", "المعارضة تنتقد خطة الحكومة."], "der Krieg": ["Der Krieg hat viele Familien zerstört.", "دمّرت الحرب عائلات كثيرة."], "der Angriff": ["Der Angriff dauerte nur wenige Minuten.", "الهجوم لم يستمر إلا دقائق قليلة."], "die Waffe": ["Die Polizei hat eine Waffe gefunden.", "عثرت الشرطة على سلاح."], "der Soldat": ["Der Soldat kehrt nach Hause zurück.", "الجندي يعود إلى بيته."], "der Flüchtling": ["Viele Flüchtlinge suchen Schutz in Europa.", "كثير من اللاجئين يبحثون عن الحماية في أوروبا."], "flüchten": ["Die Menschen mussten vor dem Krieg flüchten.", "اضطر الناس إلى الفرار من الحرب."], "das Reisebüro": ["Im Reisebüro habe ich eine Reise nach Spanien gebucht.", "حجزت في وكالة السفر رحلة إلى إسبانيا."], "das Gepäck": ["Mein Gepäck ist leider nicht angekommen.", "للأسف لم تصل أمتعتي."], "die Sehenswürdigkeit": ["Der Eiffelturm ist eine berühmte Sehenswürdigkeit.", "برج إيفل معلم سياحي مشهور."], "sorgfältig": ["Bitte lies den Text sorgfältig.", "من فضلك اقرأ النص بعناية."], "der Reisepass": ["Vergiss deinen Reisepass nicht!", "لا تنسَ جواز سفرك!"], "der Bahnhof": ["Wir treffen uns um acht Uhr am Bahnhof.", "نلتقي في الثامنة في محطة القطار."], "die Fahrkarte": ["Wo kann ich eine Fahrkarte kaufen?", "أين يمكنني شراء تذكرة؟"], "der Fahrplan": ["Laut Fahrplan kommt der Zug um 14 Uhr an.", "حسب جدول الرحلات يصل القطار الساعة الثانية."], "der Zug": ["Der Zug nach Berlin hat Verspätung.", "القطار المتجه إلى برلين متأخر."], "die Maschine": ["Die Maschine ist seit gestern kaputt.", "الآلة معطّلة منذ أمس."], "funktionieren": ["Mein Handy funktioniert nicht mehr.", "هاتفي لم يعد يعمل."], "benutzen": ["Darf ich dein Wörterbuch benutzen?", "هل يمكنني استعمال قاموسك؟"], "die Technik": ["Die moderne Technik macht vieles einfacher.", "التقنية الحديثة تسهّل أشياء كثيرة."], "der Partner": ["Ich spreche mit meinem Partner über die Zukunft.", "أتحدث مع شريكي عن المستقبل."], "sich verlieben": ["Sie hat sich in einen Kollegen verliebt.", "وقعت في حب زميل لها."], "sich vertragen": ["Die Geschwister vertragen sich gut.", "الإخوة ينسجمون جيدًا."], "die Hochzeit": ["Die Hochzeit findet im Sommer statt.", "حفل الزفاف سيكون في الصيف."], "sich trennen": ["Das Paar hat sich nach zehn Jahren getrennt.", "انفصل الزوجان بعد عشر سنوات."], "heiraten": ["Sie wollen nächstes Jahr heiraten.", "يريدان الزواج السنة المقبلة."], "vorhaben": ["Was hast du am Wochenende vor?", "ماذا تنوي أن تفعل في نهاية الأسبوع؟"], "das Ziel": ["Mein Ziel ist es, die B1-Prüfung zu bestehen.", "هدفي هو اجتياز امتحان B1."], "die Veränderung": ["Die Veränderung war nicht leicht für ihn.", "لم يكن التغيير سهلًا عليه."], "der Wunsch": ["Mein größter Wunsch ist eine Reise nach Japan.", "أمنيتي الكبرى رحلة إلى اليابان."], "die Absicht": ["Ich habe nicht die Absicht, die Stadt zu verlassen.", "ليست لدي نية لمغادرة المدينة."], "verbieten": ["Das Gesetz verbietet das Rauchen hier.", "القانون يمنع التدخين هنا."], "erlauben": ["Meine Eltern erlauben mir, länger auszugehen.", "يسمح لي والداي بالخروج لوقت أطول."], "der Konsum": ["Der Konsum von Plastik muss sinken.", "يجب أن ينخفض استهلاك البلاستيك."], "die Werbung": ["Die Werbung im Fernsehen nervt mich.", "إعلانات التلفاز تزعجني."], "der Verbraucher": ["Verbraucher sollten Preise vergleichen.", "على المستهلكين مقارنة الأسعار."]};
+function findEx(de){if(EXD[de])return{ex:EXD[de][0],xa:EXD[de][1]};const w=de.replace(/^(der|die|das)\s+/i,"").replace(/^sich\s+/i,"").split(/[\s,/(]/)[0].toLowerCase();if(w.length<4)return null;
+ const st=[w.replace(/(en|n|e)$/,""),w.replace(/^(an|auf|aus|ab|ein|mit|vor|zu|um|bei|nach|zurück)/,"").replace(/(en|n|e)$/,"")].filter(x=>x.length>=4);
+ const r=exIdx().find(x=>{const l=x[0].toLowerCase();return st.some(y=>l.includes(y))});return r?{ex:r[0],xa:r[1]}:null}
+function parseGen(t){const out=[],d=dnow();
+ t.split(/\r?\n/).forEach(l=>{l=l.replace(/[\u200e\u200f]/g,"").trim();if(!l)return;
+  let p=l.includes("\t")?l.split("\t"):l.includes("|")?l.split("|"):l.includes(";")?l.split(";"):/ [-–—:=] /.test(l)?l.split(/ [-–—:=] /):(l.includes(",")&&ARX.test(l))?l.split(","):null;
+  if(!p||p.length<2)return;p=p.map(x=>x.trim().replace(/^"|"$/g,""));
+  if(/ [-–—:=] /.test(p[0])&&!ARX.test(p[1])&&p.length>1)p=[...p[0].split(/ [-–—:=] /),...p.slice(1)];
+  let de=p[0],ar=p[1];if(ARX.test(de)&&!/[A-Za-zÄÖÜäöüß]/.test(de)&&!ARX.test(ar))[de,ar]=[ar,de];
+  if(!de||!ar)return;const e={d,de,ar};if(p[2])e.ex=p[2];if(p[3])e.xa=p[3];out.push(e)});return out}
+const HDR=new Set(["Deutsch","Arabisch","Français","Französisch","English","Englisch","German","Arabic","French","Arabic Translation","Beispiel","Beispielsatz","B1-Beispiel","B1-Beispielsatz auf Deutsch","Beispiel / Korrektur","Hinweis / Beispiel","Übersetzung","Übersetzung (Arabisch)","Struktur","العربية","الترجمة العربية","Erklärung","Grammatikstruktur","Ausdruck","Unterschied","Redemittel","Verwendung"]);
+const DTL=/^\s*\d{1,2}(?:\/\d{1,2})?\.\d{1,2}\.\d{4}\s*$/m;
+const stemIn=(w,x)=>{w=w.replace(/^(der|die|das|sich)\s+/i,"").split(/[\s,/(]/)[0].toLowerCase().replace(/(en|n|e)$/,"");return w.length>=3&&x.toLowerCase().includes(w)};
+function parseSmart(txt){
+ const DT=/^(\d{1,2})(?:\/\d{1,2})?\.(\d{1,2})\.(\d{4})$/,secs=[];let cur={d:dnow(),L:[]};secs.push(cur);
+ txt.split(/\r?\n/).forEach(r=>{const l=r.replace(/[\u200e\u200f]/g,"").trim(),m=DT.exec(l);if(m){cur={d:m[1]+"."+m[2],L:[]};secs.push(cur)}else if(l&&!HDR.has(l))cur.L.push(l)});
+ const out=[],seen=new Set(),sent=x=>/[.!?]$/.test(x)&&x.split(/\s+/).length>=3;
+ const add=(d,o)=>{const k=o.de+"|"+(o.ar||"")+"|"+(o.ex||"");if(seen.has(k))return;seen.add(k);out.push(Object.assign({d},o))};
+ secs.forEach(s=>{const L=s.L,A=k=>k<L.length&&ARX.test(L[k]),T=k=>k<L.length&&!ARX.test(L[k]);let i=0;
+  while(i<L.length){
+   if(T(i)&&A(i+1)){
+    if(T(i+2)&&T(i+3)&&T(i+4)&&A(i+5)&&(i+6>=L.length||T(i+6))){add(s.d,{de:L[i],ar:L[i+1],fr:L[i+2],en:L[i+3],ex:L[i+4],xa:L[i+5]});i+=6}
+    else if(T(i+2)&&T(i+3)&&A(i+4)&&(i+5>=L.length||T(i+5))){add(s.d,{de:L[i],ar:L[i+1],fr:L[i+2],ex:L[i+3],xa:L[i+4]});i+=5}
+    else if(T(i+2)&&T(i+3)&&T(i+4)&&!A(i+5)&&sent(L[i+4])&&!sent(L[i+2])){add(s.d,{de:L[i],ar:L[i+1],fr:L[i+2],en:L[i+3],ex:L[i+4]});i+=5}
+    else if(T(i+2)&&A(i+3)&&sent(L[i+2])&&!sent(L[i])&&stemIn(L[i],L[i+2])){add(s.d,{de:L[i],ar:L[i+1],ex:L[i+2],xa:L[i+3]});i+=4}
+    else{add(s.d,{de:L[i],ar:L[i+1]});i+=2}
+   }else if(T(i)&&T(i+1)&&A(i+2)&&!sent(L[i])&&sent(L[i+1])){add(s.d,{de:L[i],ar:L[i+2],ex:L[i+1],xa:L[i+2]});i+=3}
+   else i++}});
+ return out}
+const parseAny=t=>DTL.test(t)?parseSmart(t):parseGen(t);
+function ipv(){const t=document.getElementById("iA").value,r=t.trim()?parseAny(t):[],el=document.getElementById("ipv");IM=r;
+ el.innerHTML=r.length?`<p><b>${r.length}</b> كلمة جاهزة للاستيراد:</p>`+r.slice(0,5).map(e=>`<div class="ex"><span>${esc(e.de)}</span><span class="ar" lang="ar">${esc(e.ar||"")}</span></div>`).join(""):t.trim()?`<p class="nt">ما لقيت حتى كلمة. استعمل: <span dir="ltr">Wort - المعنى</span> (كل كلمة فـ سطر).</p>`:""}
+function doImp(replace){const r=IM;if(!r.length)return;const seen=new Set(replace?[]:WE.map(e=>e.de)),add=r.filter(e=>!seen.has(e.de)&&seen.add(e.de));
+ WE=replace?add:WE.concat(add);if(replace)WS={d:0,done:[]};wbuild();
+ wmsg="تمت إضافة "+add.length+" كلمة"+(r.length-add.length?" (تجاهلت "+(r.length-add.length)+" مكررة)":"")+". كتلقاها دابا فـ البطاقات.";
+ try{localStorage.setItem("b1w",JSON.stringify(WE));wsave()}catch(_){}showImp=false;IM=[];fs=null;render()}
+function vImp(){return card(`<div class="lh">استيراد الكلمات ← بطاقات</div><p class="nt">لصق قائمتك، كل كلمة فـ سطر بإحدى هاد الصيغ:<br><span dir="ltr">der Unfall - الحادث</span><br><span dir="ltr">Wort | المعنى | Beispielsatz | ترجمة المثال</span><br>كيدعم TAB وملفات CSV/TXT وتصدير Anki/Quizlet، وصيغة Google Docs القديمة (تاريخ ثم Deutsch / Arabisch).</p><textarea id="iA" rows="8" dir="ltr" placeholder="der Unfall - الحادث&#10;absagen - يعتذر / يرفض | Ich muss leider absagen."></textarea><div class="row"><input id="iF" type="file" accept=".txt,.csv,.tsv,text/plain" aria-label="اختر ملف"></div><div id="ipv" aria-live="polite"></div><div class="row"><button class="xb" data-x="ii|m">➕ أضف للقائمة</button>${WE.length?`<button class="xb" data-x="ii|r">♻ استبدل القائمة</button>`:""}</div><div class="lh">إضافة كلمة وحدة</div><div class="row"><input id="iD" dir="ltr" placeholder="Wort"><input id="iR" placeholder="المعنى"></div><div class="row"><input id="iE" dir="ltr" placeholder="Beispielsatz (اختياري)"><button class="xb" data-x="ia">أضف</button></div>${WE.length?`<div class="row"><button class="xb" data-x="ib">رجوع</button><button class="dl" data-x="ic">${icf?"تأكيد: مسح "+WE.length+" كلمة؟":"مسح القائمة"}</button></div>`:""}`)}
+
+/* ---------- Grammar quiz ---------- */
+const allQ=()=>{const a=[];L.forEach((l,i)=>l[3].forEach((_,k)=>a.push(i+"-"+k)));return a};
+function qStart(m){let it=m==="e"?Object.keys(E).filter(k=>E[k]===0&&L[k.split("-")[0]]):shuf(allQ()).slice(0,10);it=shuf(it).slice(0,10);if(!it.length){qz=null;xm="menu";return false}qz={it,i:0,s:0,f:0,ok:0};xm="q";return true}
+function vQz(){const q=qz;
+ if(q.i>=q.it.length){log("qs");return card(`<div class="lh">النتيجة: ${q.s} / ${q.it.length}</div><p>${q.s/q.it.length>=.7?"ممتاز! 🎉":"عاود الأسئلة الغالطة من «أخطائي»."}</p><button class="xb" data-x="m|menu">رجوع</button>`)}
+ const id=q.it[q.i],[i,k]=id.split("-"),x=L[i][3][k];
+ return card(`<div class="lh">${q.i+1} / ${q.it.length} <small>${esc(L[i][0])}</small></div><p class="de" dir="ltr">${esc(x[0])}</p>`+(q.f?`<div class="fb ${q.ok?"ok":"no"}" role="status">${q.ok?"صحيح! ":"خطأ. الجواب: <b dir=\"ltr\">"+esc(x[1])+"</b>. "}${x[2]}</div><button class="xb" data-x="qn">التالي</button>`:`<div class="row"><input data-xi dir="ltr" autocomplete="off" autocapitalize="off" aria-label="جوابك"><button data-x="qc">تحقق</button></div>`))}
+function qCheck(){const inp=document.querySelector("[data-xi]");if(!inp||!inp.value.trim())return;const id=qz.it[qz.i],[i,k]=id.split("-"),x=L[i][3][k];
+ qz.ok=x[1].split("/").some(a=>norm(a)===norm(inp.value));qz.f=1;if(qz.ok)qz.s++;E[id]=qz.ok?1:0;sv();log("q");if(qz.ok)log("c");render()}
+
+/* ---------- Lesen / Hören ---------- */
+function vTx(){const t=tx,T=TX[t.i],h=t.m==="h",n=T[4].filter((s,k)=>t.a[k]===s[1]).length,all=t.a.every(v=>v!=null);
+ return card(`<div class="lh">${h?"Hören 🎧":"Lesen 📖"} · ${esc(T[1])}</div>`+(h?`<div class="row"><button class="xb" data-x="sy">🔊 شغّل النص</button><button class="dl" data-x="tr">${t.show?"أخفِ":"اكشف"} النص</button></div>${t.show?`<p class="de" dir="ltr">${esc(T[2])}</p>`:`<p class="nt">سمع النص مرتين: الفكرة العامة ثم التفاصيل.</p>`}`:`<p class="de" dir="ltr">${esc(T[2])}</p>`)
+ +T[4].map((s,k)=>`<div class="q"><p dir="ltr">${esc(s[0])}</p>`+(t.a[k]==null?`<div class="row"><button data-x="ta|${k}|1">Richtig ✓</button><button data-x="ta|${k}|0">Falsch ✗</button></div>`:`<div class="fb ${t.a[k]===s[1]?"ok":"no"}" role="status">${t.a[k]===s[1]?"صحيح! ":"خطأ. "}${s[2]}</div>`)+`</div>`).join("")
+ +(all?`<div class="lh">النتيجة: ${n} / ${T[4].length}</div>`:"")+`<div class="row"><button class="xb" data-x="tx|${t.m}">نص آخر</button><button class="xb" data-x="m|menu">رجوع</button></div>`)}
+
+/* ---------- Schreiben ---------- */
+const WT=[["رسالة غير رسمية","Schreibe an einen Freund / eine Freundin: Du lädst ihn/sie zu deinem Geburtstag ein. Sage, wann und wo die Feier ist, und bitte um Hilfe bei der Planung.",80],["رسالة رسمية","Schreibe an das Reisebüro: Dein Flug wurde gestrichen. Beschreibe das Problem und bitte um Erstattung oder einen neuen Flug.",80],["منتدى: رأي","Online Leute treffen oder spontan? Schreibe deine Meinung in einem Forum: Vorteile, Nachteile, ein Beispiel.",80],["اعتذار","Du kannst morgen nicht zum Deutschkurs kommen. Schreibe dem Lehrer: Grund, Entschuldigung, Bitte um die Hausaufgaben.",60]];
+const wc=s=>(s.trim().match(/\S+/g)||[]).length;
+function vWt(){const w=WT[wt],d=WR[wt]||"";
+ return card(`<div class="lh">Schreiben · ${w[0]}</div><p class="de" dir="ltr">${esc(w[1])}</p><div class="row">${WT.map((x,i)=>`<button class="dl" data-x="wt|${i}" ${i===wt?'aria-pressed="true"':""}>${i+1}</button>`).join("")}</div><textarea id="wta" rows="10" dir="ltr" placeholder="Schreibe hier …" aria-label="نصّك">${esc(d)}</textarea><div class="row"><span>الكلمات: <b id="wc">${wc(d)}</b> / ${w[2]}</span><b id="tm">30:00</b><button data-x="tm|1800">ابدأ 30 دقيقة</button></div>`+["Anrede + Schluss (Liebe/Sehr geehrte … · Viele/Mit freundlichen Grüßen)","كل النقاط ديال المهمة مغطّاة","استعملت weil / obwohl / deshalb / dass","راجعت الأفعال في آخر الجملة الفرعية"].map(t=>`<label class="it"><input type="checkbox"> <span dir="auto">${t}</span></label>`).join("")+`<div class="row"><button class="xb" data-x="wd">✅ كملت الكتابة</button><button class="xb" data-x="m|menu">رجوع</button></div>`)+gen("W")}
+
+/* ---------- Sprechen ---------- */
+function vSp(){const s=SP[sp.i];
+ return card(`<div class="lh">Sprechen · ${esc(s[1])}</div><p class="de" dir="ltr">${esc(s[2])}</p><div class="row"><b id="tm">03:00</b><button data-x="tm|180">ابدأ 3 دقائق</button><button data-x="rc">🎙️ سجّل</button><button data-x="rs">⏹ وقّف</button></div><audio id="pl" controls hidden></audio><div class="row"><button class="dl" data-x="sm">${sp.m?"أخفِ":"اعرض"} الإجابة النموذجية</button></div>${sp.m?`<div class="ex"><span>${esc(s[3])}</span><span class="ar" lang="ar">${esc(s[4])}</span></div>`:""}<div class="row"><button class="xb" data-x="sp|r">موضوع آخر</button><button class="xb" data-x="m|menu">رجوع</button></div>`)+gen("S")}
+
+function vMenu(){const bad=Object.keys(E).filter(k=>E[k]===0).length;
+ return card(`<div class="lh">تدريب على امتحان B1</div><div class="xg">`+[["qs|r","✍️","قواعد: 10 أسئلة"],["qs|e","🔁","أخطائي ("+bad+")"],["tx|l","📖","Lesen: صح/خطأ"],["tx|h","🎧","Hören: بلا نص"],["wt|0","📝","Schreiben"],["sp|r","🎤","Sprechen"]].map(([a,i,t])=>`<button class="xb" data-x="${a}"><span>${i}</span>${t}</button>`).join("")+`</div>`)}
+const vX=()=>xm==="q"?vQz():xm==="t"?vTx():xm==="w"?vWt():xm==="s"?vSp():vMenu();
+
+/* ---------- Stats + settings ---------- */
+function streak(){let n=0,d=new Date();if(!act(ds(d)))d=new Date(+d-DAY);while(act(ds(d))){n++;d=new Date(+d-DAY)}return n}
+function vP(){const days=[...Array(7)].map((_,i)=>new Date(Date.now()-(6-i)*DAY)),mx=Math.max(1,...days.map(d=>act(ds(d))));
+ const ev=Object.keys(E),ok=ev.filter(k=>E[k]===1).length,weak={};ev.filter(k=>E[k]===0).forEach(k=>{const t=L[k.split("-")[0]];if(t)weak[t[0]]=(weak[t[0]]||0)+1});
+ const wk=Object.entries(weak).sort((a,b)=>b[1]-a[1]).slice(0,4);
+ const all=[];D.forEach(([w,ls])=>keys(ls).forEach(k=>all.push(w+"-"+k)));const pd=all.filter(k=>S[k]).length;
+ const learned=Object.keys(SR).length,mature=Object.values(SR).filter(c=>c.i>=21).length,due=Object.values(SR).filter(c=>c.due<=Date.now()).length;
+ const dl=ST.exam?Math.ceil((new Date(ST.exam+"T00:00")-Date.now())/DAY):null;
+ return card(`<div class="lh">إحصائياتك</div><div class="stats"><div class="stat"><strong>🔥 ${streak()}</strong><span>أيام متتالية</span></div><div class="stat"><strong>${learned}</strong><span>كلمة مدروسة · ${mature} راسخة</span></div><div class="stat"><strong>${ev.length?Math.round(ok/ev.length*100)+"%":"—"}</strong><span>دقة القواعد</span></div></div>
+<div class="bars" role="img" aria-label="نشاط آخر 7 أيام">${days.map(d=>{const a=act(ds(d));return`<div><i style="height:${Math.max(4,a/mx*70)}px"></i><small>${a}</small><small>${d.toLocaleDateString("ar",{weekday:"short"})}</small></div>`}).join("")}</div>
+<p>الخطة: ${pd} / ${all.length} نشاط · بطاقات مستحقة: ${due}${dl!=null?` · <b>${dl>0?dl+" يوم على الامتحان":dl===0?"الامتحان اليوم!":"الامتحان فات"}</b>`:""}</p>
+${wk.length?`<div class="lh">مواضيع ضعيفة</div>`+wk.map(([t,n])=>`<div class="off">${esc(t)} — ${n} أخطاء</div>`).join(""):""}`)
+ +card(`<div class="lh">الإعدادات والتذكير</div><div class="set"><label>تاريخ الامتحان <input type="date" data-xs="exam" value="${ST.exam}"></label><label>بطاقات جديدة/يوم <select data-xs="new">${[5,10,15,20,30].map(n=>`<option ${n===ST.new?"selected":""}>${n}</option>`).join("")}</select></label><label>اتجاه البطاقات <select data-xs="dir"><option value="d" ${ST.dir==="d"?"selected":""}>ألماني ← عربي</option><option value="a" ${ST.dir==="a"?"selected":""}>عربي ← ألماني</option></select></label><label>وقت التذكير <input type="time" data-xs="rt" value="${ST.rt}"></label></div><div class="row"><button class="xb" data-x="nt">🔔 ${ST.rem?"التنبيهات مفعّلة":"فعّل التنبيهات"}</button><button class="xb" data-x="ics">📅 تذكير يومي في التقويم</button></div><p class="nt">التنبيهات كتخدم غير والتطبيق مفتوح؛ ملف التقويم (.ics) هو الأضمن باش يذكّرك الهاتف يوميًا.</p>`)}
+
+/* ---------- render hook ---------- */
+const NT=[["X","تدريب"],["F","بطاقات"],["P","إحصائيات"]];
+const R0=render;
+render=function(){clearInterval(tid);R0();
+ const n=document.getElementById("nav");n.insertAdjacentHTML("afterbegin",NT.map(([k,t])=>`<button data-nt="${k}" ${tab===k?'aria-current="true"':""}>${t}</button>`).join(""));
+ const a=document.getElementById("app"),due=Object.values(SR).filter(c=>c.due<=Date.now()).length;
+ if(tab==="X")a.innerHTML=vX();else if(tab==="F")a.innerHTML="";else if(tab==="P")a.innerHTML=vP();
+ else if(due&&tab!=="F"){a.insertAdjacentHTML("afterbegin",`<div class="nb">عندك ${due} بطاقة للمراجعة <button class="xb" data-nt="F">ابدأ</button></div>`)}
+ if(tab==="W"&&(!WE.length||showImp))a.innerHTML=vImp();
+ const c=n.querySelector("[aria-current=true]");if(c&&c.scrollIntoView)c.scrollIntoView({block:"nearest",inline:"center"});
+ const i=a.querySelector("[data-xi]");if(i)i.focus();
+ const lv=document.getElementById("live");if(lv){const dl=ST.exam?Math.ceil((new Date(ST.exam+"T00:00")-Date.now())/DAY):null,ex=dl!=null&&dl>=0;
+  lv.innerHTML=[["🔥 "+streak(),"أيام متتالية"],[due,"بطاقات للمراجعة"],[Object.keys(SR).length,"كلمة مدروسة"],[ex?dl:act(today()),ex?"يوم للامتحان":"نشاط اليوم"]].map(([x,y])=>`<div class="stat"><strong>${x}</strong><span>${y}</span></div>`).join("")}
+ let o=document.getElementById("fcs");document.body.style.overflow=tab==="F"?"hidden":"";
+ if(tab==="F"){if(!o){o=document.createElement("div");o.id="fcs";o.className="fs";document.body.appendChild(o)}o.innerHTML=vF();
+  if(fs&&ST.auto&&ST.dir!=="a"&&fs.q[0]&&!fs.rv&&fs.sp!==fs.q[0]){fs.sp=fs.q[0];wsay(fs.q[0])}}else if(o)o.remove()};
+const beep=()=>{try{navigator.vibrate&&navigator.vibrate(300)}catch(_){}};
+function timer(s){clearInterval(tid);const end=Date.now()+s*1e3;if(s===180)log("sp");const f=()=>{const r=Math.max(0,Math.round((end-Date.now())/1e3)),el=document.getElementById("tm");if(el)el.textContent=pad(r/60|0)+":"+pad(r%60);if(!r){clearInterval(tid);beep()}};f();tid=setInterval(f,500)}
+function ics(){const[h,m]=ST.rt.split(":"),d=new Date(),st=d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+"T"+h+m+"00";
+ const t=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Deutsch B1 Pro//AR","BEGIN:VEVENT","UID:b1-daily@deutsch-b1-pro","DTSTAMP:"+new Date().toISOString().replace(/[-:]|\.\d{3}/g,""),"DTSTART:"+st,"DURATION:PT30M","RRULE:FREQ=DAILY","SUMMARY:Deutsch B1 – مراجعة اليوم","BEGIN:VALARM","TRIGGER:PT0M","ACTION:DISPLAY","DESCRIPTION:Deutsch B1 Pro","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/calendar"}));a.download="deutsch-b1-reminder.ics";a.click()}
+async function recStart(){try{const s=await navigator.mediaDevices.getUserMedia({audio:true});rec=new MediaRecorder(s);chunks=[];rec.ondataavailable=v=>chunks.push(v.data);rec.onstop=()=>{const p=document.getElementById("pl");if(p){p.src=URL.createObjectURL(new Blob(chunks));p.hidden=false}s.getTracks().forEach(t=>t.stop());log("sp")};rec.start()}catch(_){alert("ما قدرناش نستعملو الميكرو. تأكد من الإذن.")}}
+document.addEventListener("click",ev=>{if(ev.target.closest("input,textarea,select,.sw"))return;const b=ev.target.closest("[data-x],[data-nt]");if(!b)return;
+ if(b.dataset.nt){if(tab!=="F")prev=tab;tab=b.dataset.nt;op=null;if(tab==="F")fs=null;if(tab==="X")xm="menu";render();scrollTo(0,0);return}
+ if(!b.dataset.x)return;const[c,p1,p2]=b.dataset.x.split("|");
+ if(c==="m"){xm="menu"}
+ else if(c==="qs"){if(!qStart(p1)){alert("ما كاين حتى خطأ مسجّل. جرّب أسئلة عشوائية.")}}
+ else if(c==="qc"){qCheck();return}else if(c==="qn"){qz.i++;qz.f=0}
+ else if(c==="tx"){const i=Math.random()*TX.length|0;tx={i,m:p1,a:TX[i][4].map(()=>null),show:0};xm="t"}
+ else if(c==="ta"){tx.a[+p1]=+p2;if(tx.a.every(v=>v!=null)){log("tx");TX[tx.i][4].forEach(s=>0)}}
+ else if(c==="tr"){tx.show=!tx.show}
+ else if(c==="sy"){if(tab==="F"&&fs)wsay(fs.q[0]);else if(tx)say("t"+tx.i);return}
+ else if(c==="wt"){wt=+p1;xm="w"}
+ else if(c==="wd"){log("wr");alert("برافو! تسجّلات الجلسة.");return}
+ else if(c==="sp"){sp={i:Math.random()*SP.length|0,m:0};xm="s"}
+ else if(c==="sm"){sp.m=!sp.m}
+ else if(c==="tm"){timer(+p1);return}
+ else if(c==="rc"){recStart();return}else if(c==="rs"){if(rec&&rec.state==="recording")rec.stop();return}
+ else if(c==="g"){gr(+p1)}else if(c==="fx"){fs=mkQ(5)}
+ else if(c==="flip"){if(fs.mn||fs.gs){fs.mn=0;fs.gs=0}else if(!fs.ed)fs.rv=!fs.rv}
+ else if(c==="fc"){tab=prev&&prev!=="F"?prev:"X";fs=null}
+ else if(c==="fav"){const id=fs.q[0];ST.fav=ST.fav||{};ST.fav[id]=!ST.fav[id];sd(K.set,ST)}
+ else if(c==="fedit"){fs.ed=!fs.ed;fs.mn=0}else if(c==="fmore"){fs.mn=!fs.mn;fs.ed=0}else if(c==="fset"){fs.gs=!fs.gs}
+ else if(c==="fsv"){const id=fs.q[0],ar=document.getElementById("eA").value.trim(),ex=document.getElementById("eX").value.trim();OV[id]={ar,ex};sd(K.ov,OV);const cd=fs.m.get(id);if(ar)cd.ar=ar;cd.ex=ex;fs.ed=0}
+ else if(c==="fsus"){const id=fs.q.shift();SR[id]=Object.assign(SR[id]||{ef:2.5,n:0,i:0,l:0},{sus:1,due:9e15});sd(K.srs,SR);fs.mn=0}
+ else if(c==="frst"){delete SR[fs.q[0]];sd(K.srs,SR);fs.mn=0;fs.rv=0}
+ else if(c==="ii"){doImp(p1==="r");return}
+ else if(c==="ia"){const de=document.getElementById("iD").value.trim(),ar=document.getElementById("iR").value.trim(),ex=document.getElementById("iE").value.trim();if(!de||!ar)return;IM=[{d:dnow(),de,ar,ex}];doImp(false);return}
+ else if(c==="ib"){showImp=false}
+ else if(c==="ic"){if(!icf){icf=1}else{icf=0;WE=[];WS={d:0,done:[]};wbuild();try{localStorage.removeItem("b1w");wsave()}catch(_){}showImp=false;fs=null}}
+ else if(c==="nt"){if(!("Notification" in window)){alert("المتصفح ما كيدعمش التنبيهات.");return}Notification.requestPermission().then(r=>{ST.rem=r==="granted"?1:0;sd(K.set,ST);render()});return}
+ else if(c==="ics"){ics();return}
+ render()});
+document.addEventListener("keydown",ev=>{if(ev.key==="Enter"&&ev.target.dataset&&"xi" in ev.target.dataset){ev.preventDefault();qCheck()}});
+document.addEventListener("input",ev=>{if(ev.target.id==="iA"){ipv();return}if(ev.target.id==="wta"){WR[wt]=ev.target.value;document.getElementById("wc").textContent=wc(ev.target.value);clearTimeout(ev.target._t);ev.target._t=setTimeout(()=>sd(K.wr,WR),400)}});
+document.addEventListener("change",ev=>{if(ev.target.id==="iF"){const f=ev.target.files[0];if(f)f.text().then(x=>{document.getElementById("iA").value=x;ipv()});return}const k=ev.target.dataset&&ev.target.dataset.xs;if(!k)return;const t=ev.target;if(k==="auto"){ST.auto=t.checked?1:0;sd(K.set,ST);return}
+ const v=t.value;ST[k]=(k==="new"||k==="round")?+v:v;sd(K.set,ST);fs=null;if(tab==="F")render()});
+function chkRem(){if(!ST.rem||!("Notification" in window)||Notification.permission!=="granted")return;const n=new Date(),[h,m]=ST.rt.split(":").map(Number);
+ if(n.getHours()*60+n.getMinutes()>=h*60+m&&ST.last!==today()&&!act(today())){ST.last=today();sd(K.set,ST);try{new Notification("Deutsch B1 Pro",{body:"وقت المراجعة اليومية 📚",icon:"icon-192.png"})}catch(_){}}}
+setInterval(chkRem,3e4);chkRem();
+render();
+})();
+</script>
+</body></html>
